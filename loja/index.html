@@ -3,12 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Palavra Ensinada · Materiais</title>
-<meta name="description" content="E-books e apostilas em PDF do canal Palavra Ensinada. Veja a prévia de cada material, pague com segurança e acesse na hora.">
-<meta property="og:title" content="Palavra Ensinada · Materiais de estudo bíblico">
-<meta property="og:description" content="E-books e apostilas em PDF. Veja a prévia, pague com segurança e acesse assim que o pagamento for confirmado.">
+<title>A Jornada da Comunhão · 150 dias nos Salmos · Palavra Ensinada</title>
+<meta name="description" content="Devocional em PDF do canal Palavra Ensinada: 150 dias nos Salmos, uma página por dia. Acesso imediato, Pix ou cartão e garantia de 7 dias.">
+<meta property="og:title" content="A Jornada da Comunhão · 150 dias nos Salmos">
+<meta property="og:description" content="Uma página por dia, do Salmo 1 ao 150. Devocional em PDF do canal Palavra Ensinada, com acesso imediato.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://palavra-ensinada.vercel.app/">
+<meta property="og:image" content="https://palavra-ensinada.vercel.app/capas/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://palavra-ensinada.vercel.app/">
 <meta name="theme-color" content="#fbf9f4">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231c2230'/%3E%3Cg stroke='%23d9b45f' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M32 26v-12M22 28l-6-8M42 28l6-8'/%3E%3Cpath d='M32 36c-7-4-15-4-22-1v17c7-3 15-3 22 1 7-4 15-4 22-1V35c-7-3-15-3-22 1zM32 36v17'/%3E%3C/g%3E%3C/svg%3E">
@@ -16,11 +19,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
-/* VOICE: sereno e confiável, agora com acabamento de produto digital moderno.
-   IDEA: a vitrine de uma Bíblia de estudo: você folheia antes de levar (prévia de cada material).
-   PICTURE: a Bíblia aberta do canal com a luz saindo das páginas, sobre um palco de papel e ouro.
-   COLOUR and TYPE: papel #fbf9f4, tinta #1c2230, ouro #a57b25/#d9b45f; Cinzel nos títulos, Source Sans 3 no texto, Source Serif 4 nas páginas da prévia.
-   LAYOUT: topo flutuante, capa, faixa de acesso imediato, vitrine com prévias, grade de benefícios, passo a passo, segurança, dúvidas, chamada final. */
+/* VOICE: sereno e confiável, com acabamento de produto digital; um produto, uma decisão.
+   IDEA: a página é a abertura do próprio devocional: capa, uma página de verdade, o calendário da jornada.
+   PICTURE: a capa real do PDF sob a luz dourada e a página do Dia 1 inteira, sem precisar tocar em nada.
+   COLOUR and TYPE: papel #fbf9f4, tinta #1c2230, ouro #a57b25/#d9b45f; Cinzel nos títulos, Source Sans 3 no texto.
+   LAYOUT: faixa do lançamento, capa com preço e botão, calendário, por dentro, para quem é, o que recebe, como comprar, garantia, dúvidas, chamada final, barra fixa no celular. */
 :root{color-scheme:light dark;
   --bg:light-dark(#fbf9f4,#11141b);--paper:light-dark(#ffffff,#191e28);--band:light-dark(#f3eee2,#161a23);
   --ink:light-dark(#1c2230,#efe9dc);--soft:light-dark(#555c6c,#b5afa2);--line:light-dark(#e8e1d1,#2a3040);
@@ -32,10 +35,11 @@
 html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Cinzel,Georgia,serif;font-weight:700;line-height:1.08;text-wrap:balance;margin:0 0 .45em}
-h1{font-size:clamp(34px,5.4vw,56px)}h2{font-size:clamp(27px,3.8vw,40px)}h3{font-size:19px;line-height:1.25}
+h1{font-size:clamp(34px,5.6vw,58px)}h2{font-size:clamp(27px,3.8vw,40px)}h3{font-size:19px;line-height:1.25}
 p{margin:0 0 1em}a{color:inherit}
 .wrap{max-width:1180px;margin:0 auto}
-.band{padding:clamp(56px,8vw,110px) max(5vw,18px)}
+.band{padding:clamp(56px,8vw,104px) max(5vw,18px)}
+.alt{background:var(--band)}
 .lead{color:var(--soft);font-size:18px;max-width:60ch}
 .center{text-align:center}.center .lead{margin-inline:auto}
 .pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 8px;border-radius:99px;background:var(--paper);border:1px solid var(--line);font-size:14px;font-weight:600;color:var(--soft);margin-bottom:18px;box-shadow:var(--sh)}
@@ -44,10 +48,10 @@ p{margin:0 0 1em}a{color:inherit}
 :focus-visible{outline:3px solid var(--gold2);outline-offset:3px;border-radius:10px}
 .ic{width:22px;height:22px;flex:none}
 
-/* topo flutuante */
+/* topo */
 header{position:sticky;top:12px;z-index:20;padding:0 max(3vw,10px)}
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1180px;margin:12px auto 0;padding:8px 8px 8px 16px;border-radius:99px;
-  background:color-mix(in srgb,var(--paper) 78%,transparent);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border:1px solid var(--line);box-shadow:var(--sh)}
+  background:color-mix(in srgb,var(--paper) 80%,transparent);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border:1px solid var(--line);box-shadow:var(--sh)}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
 .brand .lg{width:38px;height:38px;border-radius:12px;background:var(--navy);display:grid;place-items:center;flex:none}
 .brand .lg svg{width:28px;height:28px;color:var(--gold2)}
@@ -55,136 +59,100 @@ header{position:sticky;top:12px;z-index:20;padding:0 max(3vw,10px)}
 nav{display:flex;gap:2px;align-items:center}
 nav a{text-decoration:none;color:var(--soft);font-weight:600;font-size:15px;padding:10px 14px;border-radius:99px;white-space:nowrap}
 nav a:hover{color:var(--ink);background:var(--band)}
-@media(max-width:760px){nav a:not(.btn){display:none}}
+@media(max-width:820px){nav a:not(.btn){display:none}}
 @media(max-width:400px){.brand b{font-size:15px}.brand .lg{width:34px;height:34px}}
+
+/* faixa do lançamento */
+.promo{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:4px 14px;max-width:1180px;margin:12px auto 0;width:calc(100% - 2*max(3vw,10px));padding:10px 18px;border-radius:16px;
+  background:linear-gradient(135deg,#e2c272,#c79a3c);color:#1c2230;text-decoration:none;text-align:center;font-size:15.5px}
+.promo b{font-weight:700}.promo .cd{font-variant-numeric:tabular-nums;font-weight:700;background:rgba(28,34,48,.12);border-radius:99px;padding:2px 10px;white-space:nowrap}
 
 /* botões */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 24px;border-radius:99px;border:0;white-space:nowrap;
-  background:var(--btn);color:var(--btnink);font:700 16px/1.2 "Source Sans 3",sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+  background:var(--btn);color:var(--btnink);font:700 16px/1.2 "Source Sans 3",sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 14px 26px -14px rgba(28,34,48,.7)}
 .btn.gold{background:linear-gradient(135deg,#e2c272,#c79a3c);color:var(--navy)}
 .btn.ghost{background:var(--paper);color:var(--ink);border:1px solid var(--line)}
+.btn.big{min-height:58px;padding:16px 30px;font-size:18px}
 .btn.sm{min-height:44px;padding:10px 18px;font-size:15px}
+.btn svg{width:20px;height:20px}
 .btn[aria-disabled=true]{background:var(--band);color:var(--soft);cursor:default;transform:none;box-shadow:none;border:1px dashed var(--line)}
-.btn svg{width:18px;height:18px}
 
 /* capa */
-.hero{padding-top:clamp(40px,6vw,80px)}
-.hgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,60px);align-items:center}
-.stage{position:relative;aspect-ratio:1/.9;border-radius:32px;background:radial-gradient(120% 90% at 50% 100%,#2c3548 0,#1c2230 60%);overflow:hidden;box-shadow:0 40px 80px -40px rgba(28,34,48,.7)}
-.stage>svg{position:absolute;inset:0;width:100%;height:100%}
-.float{position:absolute;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.92);color:#1c2230;border-radius:16px;padding:10px 14px;font-size:14px;font-weight:700;box-shadow:0 14px 30px -12px rgba(0,0,0,.5)}
-.float svg{width:22px;height:22px;color:#2f6b4f}.float small{display:block;font-weight:600;color:#555c6c;font-size:13px}
-.f1{left:5%;bottom:7%}.f2{right:5%;top:7%}
-.verse{display:flex;gap:14px;margin:24px 0 30px;max-width:54ch;color:var(--soft);font:italic 17px/1.55 "Source Serif 4",Georgia,serif}
-.verse::before{content:"";width:3px;border-radius:3px;background:linear-gradient(var(--gold2),transparent);flex:none}
-.verse cite{display:block;font:700 14px "Source Sans 3",sans-serif;color:var(--gold);margin-top:4px}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0;padding:0;list-style:none}
+.hero{padding-top:clamp(32px,5vw,64px)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,4vw,64px);align-items:center}
+.stage{position:relative;aspect-ratio:1/1.02;border-radius:32px;background:radial-gradient(120% 90% at 50% 100%,#2c3548 0,#1c2230 62%);overflow:hidden;box-shadow:0 40px 80px -40px rgba(28,34,48,.7);display:grid;place-items:center}
+.stage .rays{position:absolute;inset:0;width:100%;height:100%}
+.stage img{position:relative;width:min(54%,300px);height:auto;border-radius:3px 9px 9px 3px;transform:perspective(1000px) rotateY(-12deg);box-shadow:22px 30px 40px -16px rgba(0,0,0,.75)}
+.hero h1 small{display:block;font:700 15px/1.3 "Source Sans 3",sans-serif;color:var(--gold);margin-bottom:12px}
+.offer{display:flex;align-items:center;gap:14px 22px;flex-wrap:wrap;margin:26px 0 8px}
+.price{line-height:1.1;white-space:nowrap}
+.price b{font-size:40px;font-weight:700;letter-spacing:-.01em}
+.price em{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:4px}
+.price s{font-size:16px;color:var(--soft);margin-right:6px}
+.perday{display:inline-block;margin-top:6px;font-size:14px;font-weight:700;color:var(--ok)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0;padding:0;list-style:none}
 .chips li{display:flex;align-items:center;gap:8px;font-size:14.5px;font-weight:600;color:var(--soft);background:var(--paper);border:1px solid var(--line);border-radius:99px;padding:7px 14px}
 .chips svg{width:18px;height:18px;color:var(--gold)}
-@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr)}.stage{order:-1;max-width:520px;width:100%;margin:0 auto}}
-@media(max-width:420px){.float{font-size:12.5px;padding:8px 10px}.float small{font-size:11.5px}}
-@media(prefers-reduced-motion:no-preference){.rays{animation:glow 5s ease-in-out infinite alternate}@keyframes glow{from{opacity:.55}to{opacity:1}}
-  .float{animation:bob 6s ease-in-out infinite}.f2{animation-delay:-3s}@keyframes bob{50%{transform:translateY(-6px)}}}
+.sub{font-size:19px;color:var(--soft);max-width:54ch}
+.sub b{color:var(--ink)}
+@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr)}.stage{order:-1;max-width:440px;width:100%;margin:0 auto;aspect-ratio:1/.72}.stage img{width:40%;transform:perspective(1000px) rotateY(-10deg)}.offer .btn{width:100%}}
+@media(prefers-reduced-motion:no-preference){.rays{animation:glow 5s ease-in-out infinite alternate}@keyframes glow{from{opacity:.55}to{opacity:1}}}
 
-/* faixa acesso imediato */
-.now{margin:clamp(36px,5vw,56px) auto 0;max-width:1180px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px;align-items:center;
-  background:linear-gradient(135deg,#1c2230,#2c3548);color:#efe9dc;border-radius:var(--r);padding:22px 26px}
-.now .bolt{width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,#e2c272,#c79a3c);display:grid;place-items:center;color:#1c2230}
-.now .bolt svg{width:28px;height:28px}
-.now b{font:700 20px/1.25 Cinzel,Georgia,serif;color:#f0d79a;display:block;margin-bottom:2px}
-.now span{color:#c9c3b5;font-size:16px}
-@media(max-width:700px){.now{grid-template-columns:auto minmax(0,1fr)}.now .btn{grid-column:1/-1}}
+/* calendário */
+.cal{margin:clamp(36px,5vw,56px) auto 0;max-width:1180px;background:linear-gradient(135deg,#1c2230,#2c3548);color:#efe9dc;border-radius:var(--r);padding:clamp(22px,3vw,34px)}
+.cal h2{color:#f0d79a;font-size:clamp(22px,3vw,30px);margin-bottom:6px}
+.cal p{color:#c9c3b5;margin:0 0 22px;max-width:70ch}
+.months{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.months div{background:rgba(240,215,154,.08);border:1px solid rgba(240,215,154,.18);border-radius:14px;padding:12px 10px 10px}
+.months b{display:block;font:700 15px Cinzel,Georgia,serif;color:#f0d79a}
+.months span{display:block;font-size:13px;color:#c9c3b5;margin-top:2px}
+.months i{display:block;height:6px;border-radius:6px;margin-top:10px;background:linear-gradient(90deg,#e2c272,#c79a3c)}
+.ends{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:14px;font-weight:700;font-size:15px;color:#f0d79a}
+@media(max-width:560px){.months{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}.months div{padding:10px 6px 8px}.months span{display:none}.months b{font-size:13px}}
 
-/* vitrine */
-.alt{background:var(--band)}
-.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;margin-top:40px}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--sh);transition:transform .25s,box-shadow .25s}
-.card:hover{transform:translateY(-4px);box-shadow:0 30px 50px -28px rgba(28,34,48,.45)}
-.show{position:relative;height:250px;display:flex;align-items:center;justify-content:center;background:radial-gradient(70% 80% at 50% 45%,#f6e6bb 0,transparent 70%),var(--band);overflow:hidden}
-.tag{position:absolute;top:14px;left:14px;background:var(--navy);color:var(--gold3);font-size:13px;font-weight:700;padding:5px 12px;border-radius:99px;z-index:2}
-.book{height:200px;aspect-ratio:3/4.1;position:relative;transform:perspective(900px) rotateY(-18deg);transition:transform .4s;border-radius:3px 10px 10px 3px;
-  background:linear-gradient(110deg,#141925 0 7%,#2c3548 9%,#1c2230 60%,#252e42);box-shadow:16px 22px 30px -14px rgba(28,34,48,.7),inset -2px 0 0 rgba(255,255,255,.08);
-  color:var(--gold3);display:flex;flex-direction:column;justify-content:space-between;padding:20px 14px 14px 22px;text-align:left}
-.book.img{padding:0;object-fit:cover;background:#1c2230;display:block}
-.card:hover .book{transform:perspective(900px) rotateY(-6deg)}
-.book::after{content:"";position:absolute;right:-7px;top:4px;bottom:4px;width:7px;border-radius:0 3px 3px 0;background:repeating-linear-gradient(#fbf6ea 0 2px,#e8dcc0 2px 3px)}
-.book small{font:700 10.5px/1 "Source Sans 3",sans-serif;color:var(--gold2)}
-.book span{font:700 15px/1.18 Cinzel,Georgia,serif}
-.book svg{width:26px;height:26px;color:var(--gold2)}
-.body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
-.meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
-.meta span{font-size:13px;font-weight:700;color:var(--soft);background:var(--band);border-radius:99px;padding:3px 10px}
-.sum{color:var(--soft);font-size:16px;margin-bottom:14px}
-.body ul{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:8px;font-size:15.5px}
-.body li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:8px}
-.body li svg{width:18px;height:18px;color:var(--ok);margin-top:3px}
-.peek{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:14px;border:1.5px solid var(--gold2);background:color-mix(in srgb,var(--gold2) 10%,transparent);
-  color:var(--ink);font:700 15.5px "Source Sans 3",sans-serif;cursor:pointer;margin-bottom:18px;transition:background .2s}
-.peek:hover{background:color-mix(in srgb,var(--gold2) 22%,transparent)}
-.peek svg{width:18px;height:18px;color:var(--gold)}
-.buy{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:18px}
-.price{white-space:nowrap;line-height:1.15}.price s{color:var(--soft);font-size:14px;display:block}.price b{font-size:28px}
-.price em{display:block;font-style:normal;font-size:13px;color:var(--soft);margin-top:2px}
-.note{font-size:13px;color:var(--soft);margin-top:20px}
+/* por dentro */
+.inside{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,60px);align-items:start;margin-top:36px}
+.pagefig{position:relative;margin:0}
+.pagefig img{width:100%;display:block;border-radius:8px;border:1px solid var(--line);box-shadow:0 2px 0 #f1e8d4,0 5px 0 #ebe0c7,0 30px 50px -26px rgba(28,34,48,.45)}
+.pagefig figcaption{font-size:13.5px;color:var(--soft);margin-top:14px;text-align:center}
+.parts{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:p}
+.parts li{counter-increment:p;display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.parts li::before{content:counter(p);width:36px;height:36px;border-radius:12px;background:var(--navy);color:var(--gold3);display:grid;place-items:center;font:700 16px Cinzel,Georgia,serif}
+.parts b{display:block}.parts span{color:var(--soft);font-size:15.5px}
+.parts li.hl{border-color:var(--gold2);background:color-mix(in srgb,var(--gold2) 10%,var(--paper))}
+.more{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+@media(max-width:860px){.inside{grid-template-columns:minmax(0,1fr)}.pagefig{max-width:520px;margin:0 auto}}
 
-/* prévia */
-dialog{border:0;padding:0;width:min(860px,94vw);max-height:92vh;border-radius:26px;background:var(--paper);color:var(--ink);box-shadow:0 40px 100px -30px rgba(0,0,0,.6);overflow:hidden}
-dialog[open]{display:flex;flex-direction:column}
-dialog::backdrop{background:rgba(17,20,27,.6);backdrop-filter:blur(4px)}
-.dh{display:flex;gap:16px;align-items:center;padding:20px 22px;border-bottom:1px solid var(--line)}
-.dh .mini{width:46px;height:62px;border-radius:2px 6px 6px 2px;background:linear-gradient(110deg,#141925 0 9%,#2c3548 11%,#1c2230);flex:none;display:grid;place-items:center}
-.dh .mini svg{width:22px;height:22px;color:var(--gold2)}
-.dh h3{margin:0 0 2px;font-size:clamp(17px,2.4vw,21px)}.dh p{margin:0;color:var(--soft);font-size:14px}
-.x{margin-left:auto;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:22px;cursor:pointer;flex:none}
-.tabs{display:flex;gap:6px;padding:12px 22px 8px;flex:none;overflow-x:auto}
-.tabs button{border:0;background:transparent;color:var(--soft);font:700 15px "Source Sans 3",sans-serif;padding:10px 16px;border-radius:99px;cursor:pointer;min-height:44px;white-space:nowrap}
-.tabs button[aria-selected=true]{background:var(--navy);color:var(--gold3)}
-.pane{padding:20px 22px 26px;overflow-y:auto;flex:1}
-.pane h4{font:700 15px "Source Sans 3",sans-serif;margin:18px 0 8px}
-.pane p{color:var(--soft)}
-.for{display:flex;flex-wrap:wrap;gap:8px}.for span{background:var(--band);border-radius:99px;padding:6px 12px;font-size:14px;font-weight:600}
-.toc{list-style:none;margin:0;padding:0;counter-reset:t}
-.toc li{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:13px 0;border-bottom:1px dashed var(--line)}
-.toc li::before{counter-increment:t;content:counter(t,decimal-leading-zero);font:700 15px Cinzel,Georgia,serif;color:var(--gold)}
-.toc b{display:block}.toc span{color:var(--soft);font-size:15px}.toc em{font-style:normal;color:var(--soft);font-size:14px;white-space:nowrap}
-.page{position:relative;max-width:620px;margin:0 auto;background:#fffdf8;color:#2a2f3a;border:1px solid #eadfc6;border-radius:6px;padding:clamp(24px,5vw,48px);
-  box-shadow:0 2px 0 #f1e8d4,0 4px 0 #ebe0c7,0 24px 40px -24px rgba(28,34,48,.35);font:17px/1.75 "Source Serif 4",Georgia,serif;max-height:520px;overflow:hidden}
-.page .cap{font:600 12px "Source Sans 3",sans-serif;color:#a57b25;display:flex;justify-content:space-between;border-bottom:1px solid #eadfc6;padding-bottom:10px;margin-bottom:18px}
-.page h5{font:700 22px/1.2 Cinzel,Georgia,serif;margin:0 0 14px;color:#1c2230}
-.page p{color:#2a2f3a;margin:0 0 .9em}
-.page p:first-of-type::first-letter{float:left;font:700 54px/.9 Cinzel,Georgia,serif;color:#a57b25;margin:6px 8px 0 0}
-.page .ref{color:#a57b25;font:600 13px "Source Sans 3",sans-serif;white-space:nowrap}
-.page blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid #d9b45f;background:#faf3e3;font-style:italic}
-.page::after{content:"";position:absolute;left:0;right:0;bottom:0;height:150px;background:linear-gradient(transparent,#fffdf8 75%)}
-.more{text-align:center;color:var(--soft);font-size:14px;margin:14px 0 0}
-.df{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 22px;border-top:1px solid var(--line);background:var(--bg)}
-.df .price b{font-size:24px}
-@media(max-width:560px){dialog{width:100vw;max-width:100vw;max-height:94vh;margin:auto 0 0;border-radius:24px 24px 0 0}.page{font-size:16px}}
-
-/* benefícios */
-.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:40px}
-.bento>div{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px;box-shadow:var(--sh)}
-.bento .big{grid-column:span 2;background:linear-gradient(135deg,#1c2230,#2c3548);color:#efe9dc;border:0}
-.bento .big p{color:#c9c3b5}.bento .big .ib{background:linear-gradient(135deg,#e2c272,#c79a3c);color:#1c2230}
-.ib{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--band);color:var(--gold);margin-bottom:16px}
+/* cartões */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px;margin-top:36px}
+.cards>div{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:24px;box-shadow:var(--sh)}
+.cards p{color:var(--soft);font-size:15.5px;margin:0}
+.ib{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--band);color:var(--gold);margin-bottom:14px}
 .ib svg{width:24px;height:24px}
-.bento p{color:var(--soft);font-size:15.5px;margin:0}
-@media(max-width:960px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.bento{grid-template-columns:minmax(0,1fr)}.bento .big{grid-column:auto}}
+
+/* o que recebe */
+.get{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:24px;margin-top:36px;align-items:stretch}
+.getlist{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.getlist li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.getlist svg{width:22px;height:22px;color:var(--ok);margin-top:2px}
+.getlist b{display:block}.getlist span{color:var(--soft);font-size:15.5px}
+.anchor{border-radius:var(--r);background:linear-gradient(160deg,#1c2230,#2c3548);color:#efe9dc;padding:30px 26px;display:flex;flex-direction:column;justify-content:center;text-align:center;gap:6px}
+.anchor .n{font:700 clamp(44px,6vw,60px)/1 Cinzel,Georgia,serif;color:#f0d79a}
+.anchor .u{font-weight:700;font-size:17px}
+.anchor p{color:#c9c3b5;font-size:15.5px;margin:10px 0 18px}
+@media(max-width:860px){.get{grid-template-columns:minmax(0,1fr)}}
 
 /* passo a passo */
-.steps{list-style:none;padding:0;margin:44px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;counter-reset:s}
-.steps li{counter-increment:s;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:24px 20px;position:relative;box-shadow:var(--sh)}
-.steps li::before{content:counter(s);width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--navy);color:var(--gold3);font:700 19px Cinzel,Georgia,serif;margin-bottom:16px}
+.steps{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:22px 18px;box-shadow:var(--sh)}
+.steps li::before{content:counter(s);width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--navy);color:var(--gold3);font:700 19px Cinzel,Georgia,serif;margin-bottom:14px}
 .steps li.hl{border:1.5px solid var(--gold2);background:linear-gradient(180deg,color-mix(in srgb,var(--gold2) 14%,var(--paper)),var(--paper))}
 .steps li.hl::before{background:linear-gradient(135deg,#e2c272,#c79a3c);color:#1c2230}
-.steps h3{font-size:17px;margin-bottom:8px}.steps p{color:var(--soft);font-size:15px;margin:0}
-@media(max-width:1020px){.steps{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}}
+.steps h3{font-size:17px;margin-bottom:6px}.steps p{color:var(--soft);font-size:15px;margin:0}
+@media(max-width:1020px){.steps{grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}}
 
-/* segurança */
+/* garantia */
 .safe{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:start}
 .list{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px}
 .list li{display:grid;grid-template-columns:42px minmax(0,1fr);gap:14px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
@@ -209,19 +177,57 @@ summary::after{content:"+";flex:none;width:30px;height:30px;border-radius:50%;di
 details[open] summary::after{transform:rotate(45deg)}
 details p{color:var(--soft);padding:0 0 18px;margin:0}
 
+/* outros materiais (aparece quando houver mais de um) */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin-top:34px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--sh)}
+.card .show{height:220px;display:grid;place-items:center;background:radial-gradient(70% 80% at 50% 45%,#f6e6bb 0,transparent 70%),var(--band)}
+.card .show img{height:180px;border-radius:3px 8px 8px 3px;box-shadow:12px 18px 26px -12px rgba(28,34,48,.6)}
+.card .body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card .body p{color:var(--soft);font-size:15.5px;margin:0}
+.card .buy{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:14px}
+.card .price b{font-size:26px}
+
 .final{max-width:1180px;margin:0 auto;border-radius:32px;background:radial-gradient(80% 120% at 50% 0,#2c3548,#1c2230 70%);color:#efe9dc;text-align:center;padding:clamp(44px,6vw,80px) 24px}
 .final .lead{color:#c9c3b5;margin-inline:auto}
-.final svg{width:64px;height:64px;color:#d9b45f}
-.promo{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 12px;max-width:1180px;margin:12px auto 0;width:calc(100% - 2*max(3vw,10px));padding:10px 18px;border-radius:16px;
-  background:linear-gradient(135deg,#e2c272,#c79a3c);color:#1c2230;text-decoration:none;text-align:center;font-size:15.5px}
-.promo b{font-weight:700}
-.grid.one{grid-template-columns:minmax(0,1fr);max-width:820px}
-@media(min-width:760px){.grid.one .card{flex-direction:row}.grid.one .show{width:42%;height:auto;min-height:100%;flex:none}.grid.one .book{height:250px}}
-footer{padding:36px max(5vw,18px) 44px;color:var(--soft);font-size:14px}
+.final .price em{color:#c9c3b5}.final .price b{color:#f0d79a}
+.final .stack{display:flex;flex-direction:column;align-items:center;gap:16px;margin-top:22px}
+footer{padding:36px max(5vw,18px) 110px;color:var(--soft);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid var(--line);padding-top:24px}
 footer a{color:var(--soft)}
-.wa{position:fixed;right:18px;bottom:18px;z-index:30;display:flex;align-items:center;gap:8px;padding:12px 18px 12px 14px;border-radius:99px;background:#1c2230;color:#f0d79a;font:700 15px "Source Sans 3",sans-serif;text-decoration:none;box-shadow:0 14px 30px -10px rgba(0,0,0,.5)}
-.wa svg{width:22px;height:22px}@media(max-width:480px){.wa span{display:none}.wa{padding:14px}}
+
+/* barra fixa de compra (celular) e WhatsApp */
+.bar{position:fixed;left:10px;right:10px;bottom:10px;z-index:30;display:none;align-items:center;justify-content:space-between;gap:12px;padding:10px 10px 10px 18px;border-radius:20px;
+  background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line);box-shadow:0 16px 40px -12px rgba(0,0,0,.45);transform:translateY(140%);transition:transform .3s}
+.bar.on{transform:none}
+.bar .price b{font-size:22px}.bar .price em{font-size:12.5px;margin-top:1px}
+@media(max-width:860px){.bar{display:flex}}
+.wa{position:fixed;right:18px;bottom:18px;z-index:29;display:flex;align-items:center;gap:8px;padding:12px 18px 12px 14px;border-radius:99px;background:#1c2230;color:#f0d79a;font:700 15px "Source Sans 3",sans-serif;text-decoration:none;box-shadow:0 14px 30px -10px rgba(0,0,0,.5);transition:bottom .3s}
+.wa svg{width:22px;height:22px}
+@media(max-width:860px){.wa span{display:none}.wa{padding:13px}body.baron .wa{bottom:96px}}
+
+/* prévia */
+dialog{border:0;padding:0;width:min(860px,94vw);max-height:92vh;border-radius:26px;background:var(--paper);color:var(--ink);box-shadow:0 40px 100px -30px rgba(0,0,0,.6);overflow:hidden}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:rgba(17,20,27,.6);backdrop-filter:blur(4px)}
+.dh{display:flex;gap:16px;align-items:center;padding:18px 22px;border-bottom:1px solid var(--line)}
+.dh img{width:46px;border-radius:2px 6px 6px 2px;flex:none}
+.dh h3{margin:0 0 2px;font-size:clamp(17px,2.4vw,21px)}.dh p{margin:0;color:var(--soft);font-size:14px}
+.x{margin-left:auto;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:22px;cursor:pointer;flex:none}
+.tabs{display:flex;gap:6px;padding:12px 22px 8px;overflow-x:auto;flex:none}
+.tabs button{border:0;background:transparent;color:var(--soft);font:700 15px "Source Sans 3",sans-serif;padding:10px 16px;border-radius:99px;cursor:pointer;min-height:44px;white-space:nowrap}
+.tabs button[aria-selected=true]{background:var(--navy);color:var(--gold3)}
+.pane{padding:16px 22px 26px;overflow-y:auto;flex:1}
+.pane h4{font:700 15px "Source Sans 3",sans-serif;margin:18px 0 8px}
+.pane p{color:var(--soft)}
+.for{display:flex;flex-wrap:wrap;gap:8px}.for span{background:var(--band);border-radius:99px;padding:6px 12px;font-size:14px;font-weight:600}
+.toc{list-style:none;margin:0;padding:0;counter-reset:t}
+.toc li{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:13px 0;border-bottom:1px dashed var(--line)}
+.toc li::before{counter-increment:t;content:counter(t,decimal-leading-zero);font:700 15px Cinzel,Georgia,serif;color:var(--gold)}
+.toc b{display:block}.toc span{color:var(--soft);font-size:15px}.toc em{font-style:normal;color:var(--soft);font-size:14px;white-space:nowrap}
+.pane .pg{display:block;max-width:620px;width:100%;margin:0 auto;border-radius:6px;border:1px solid var(--line)}
+.df{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 22px;border-top:1px solid var(--line);background:var(--bg)}
+.df .price b{font-size:24px}
+@media(max-width:560px){dialog{width:100vw;max-width:100vw;max-height:94vh;margin:auto 0 0;border-radius:24px 24px 0 0}}
 </style>
 </head>
 <body>
@@ -233,152 +239,192 @@ footer a{color:var(--soft)}
   <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></g></symbol>
   <symbol id="i-phone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></g></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 8h6M9 11h4"/></g></symbol>
-  <symbol id="i-print" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 9V3h10v6M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/><rect x="7" y="14" width="10" height="7"/></g></symbol>
-  <symbol id="i-zoom" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5M9 11h4M11 9v4"/></g></symbol>
   <symbol id="i-eye" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g></symbol>
   <symbol id="i-cart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11h11l2-8H6.2"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/></g></symbol>
   <symbol id="i-chat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></g></symbol>
+  <symbol id="i-seed" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-9"/><path d="M12 12C12 7 8 4 4 4c0 5 3 8 8 8zM12 14c0-4 3-7 8-7 0 4-3 7-8 7z"/></g></symbol>
+  <symbol id="i-redo" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></g></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9-9a5 5 0 0 1 9-4 5 5 0 0 1 9 4c-2 4.6-9 9-9 9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-group" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 2 6 5.5"/></g></symbol>
+  <symbol id="i-pray" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 8h10"/></g></symbol>
 </svg>
 
 <header>
   <div class="top">
     <a class="brand" href="#inicio" aria-label="Palavra Ensinada, início"><span class="lg"><svg><use href="#logo"/></svg></span><b>Palavra Ensinada</b></a>
     <nav aria-label="Seções">
-      <a href="#materiais">Materiais</a><a href="#como-comprar">Como comprar</a><a href="#seguranca">Segurança</a><a href="#duvidas">Dúvidas</a>
-      <a class="btn sm" href="#materiais">Ver materiais</a>
+      <a href="#por-dentro">Por dentro</a><a href="#como-comprar">Como comprar</a><a href="#garantia">Garantia</a><a href="#duvidas">Dúvidas</a>
+      <a class="btn sm buylink" href="#comprar">Quero o meu</a>
     </nav>
   </div>
 </header>
+<a class="promo" id="promo" href="#comprar"><b></b><span></span><span class="cd" id="cd"></span></a>
 
-<a class="promo" id="promo" href="#materiais"><b></b><span></span></a>
 <main id="inicio">
-  <section class="band hero">
+  <section class="band hero" id="comprar">
     <div class="wrap hgrid">
       <div>
-        <span class="pill"><i><svg><use href="#logo"/></svg></i>Materiais de estudo do canal</span>
-        <h1>Estude a Bíblia com mais profundidade, no seu ritmo</h1>
-        <p class="lead">E-books e apostilas em PDF do canal <b>Palavra Ensinada</b>. O mesmo cuidado dos vídeos, agora em material para ler, sublinhar e guardar: fiel ao texto bíblico, com as referências indicadas e em linguagem clara.</p>
-        <blockquote class="verse"><div>“Lâmpada para os meus pés é a tua palavra, e luz para o meu caminho.”<cite>Salmos 119:105</cite></div></blockquote>
-        <div class="cta"><a class="btn" href="#materiais">Conhecer os materiais</a><a class="btn ghost" href="#como-comprar">Como funciona a compra</a></div>
+        <span class="pill"><i><svg><use href="#logo"/></svg></i>Devocional do canal Palavra Ensinada</span>
+        <h1><small>A Jornada da Comunhão</small>150 dias nos Salmos. Uma página por dia.</h1>
+        <p class="sub">Comece 2027 lendo um salmo por dia, do 1 ao 150. Cada página traz o versículo-chave, o contexto, uma reflexão para a vida real, <b>Cristo em cada salmo</b> e uma pergunta para você levar para o dia.</p>
+        <div class="offer">
+          <div class="price" id="hero-price"></div>
+          <a class="btn big gold buylink" id="hero-buy" href="#" target="_blank" rel="noopener"><svg><use href="#i-cart"/></svg>Quero começar a jornada</a>
+        </div>
+        <span class="perday" id="perday"></span>
         <ul class="chips">
-          <li><svg><use href="#i-eye"/></svg>Prévia de cada material</li>
           <li><svg><use href="#i-bolt"/></svg>Acesso imediato</li>
-          <li><svg><use href="#i-lock"/></svg>Pagamento seguro</li>
+          <li><svg><use href="#i-lock"/></svg>Pix ou cartão</li>
           <li><svg><use href="#i-shield"/></svg>Garantia de 7 dias</li>
+          <li><svg><use href="#i-book"/></svg>PDF · 169 páginas</li>
         </ul>
       </div>
-      <div class="stage" aria-hidden="true">
-        <svg viewBox="0 0 520 470" preserveAspectRatio="xMidYMid slice">
+      <div class="stage">
+        <svg class="rays" viewBox="0 0 520 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
           <defs>
-            <radialGradient id="halo" cx="50%" cy="60%" r="55%"><stop offset="0" stop-color="#f6dc95" stop-opacity=".9"/><stop offset=".4" stop-color="#d9b45f" stop-opacity=".3"/><stop offset="1" stop-color="#d9b45f" stop-opacity="0"/></radialGradient>
-            <linearGradient id="pgL" x1="0" x2="1"><stop offset="0" stop-color="#e9dcbc"/><stop offset="1" stop-color="#fffaf0"/></linearGradient>
-            <linearGradient id="pgR" x1="1" x2="0"><stop offset="0" stop-color="#e9dcbc"/><stop offset="1" stop-color="#fffaf0"/></linearGradient>
-            <linearGradient id="ray" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#f6dc95" stop-opacity=".85"/><stop offset="1" stop-color="#f6dc95" stop-opacity="0"/></linearGradient>
+            <radialGradient id="halo" cx="50%" cy="50%" r="55%"><stop offset="0" stop-color="#f6dc95" stop-opacity=".75"/><stop offset=".45" stop-color="#d9b45f" stop-opacity=".22"/><stop offset="1" stop-color="#d9b45f" stop-opacity="0"/></radialGradient>
+            <linearGradient id="ray" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#f6dc95" stop-opacity=".6"/><stop offset="1" stop-color="#f6dc95" stop-opacity="0"/></linearGradient>
           </defs>
-          <g fill="#f0d79a" opacity=".5"><circle cx="70" cy="70" r="1.6"/><circle cx="140" cy="40" r="1.2"/><circle cx="430" cy="60" r="1.6"/><circle cx="470" cy="150" r="1.2"/><circle cx="40" cy="190" r="1.2"/><circle cx="380" cy="30" r="1"/></g>
-          <circle cx="260" cy="275" r="240" fill="url(#halo)"/>
-          <g class="rays" fill="url(#ray)">
-            <path d="M252 280 230 40h60l-22 240z"/>
-            <path d="M246 282 110 80l40-22 106 220z" opacity=".75"/><path d="M274 282 410 80l-40-22-106 220z" opacity=".75"/>
-            <path d="M240 288 30 190l14-34 200 126z" opacity=".5"/><path d="M280 288 490 190l-14-34-200 126z" opacity=".5"/>
-          </g>
-          <ellipse cx="260" cy="440" rx="210" ry="18" fill="#000" opacity=".35"/>
-          <path d="M260 330c-60-30-140-34-210-14l-8 108c72-18 150-16 218 18z" fill="#6e2a27"/>
-          <path d="M260 330c60-30 140-34 210-14l8 108c-72-18-150-16-218 18z" fill="#6e2a27"/>
-          <path d="M260 320c-58-34-132-38-196-20l-6 112c66-18 138-14 202 16z" fill="url(#pgL)" stroke="#d8c79f"/>
-          <path d="M260 320c58-34 132-38 196-20l6 112c-66-18-138-14-202 16z" fill="url(#pgR)" stroke="#d8c79f"/>
-          <path d="M260 320v108" stroke="#c9b27c" stroke-width="2"/>
-          <g stroke="#cdbb90" stroke-width="3" stroke-linecap="round" fill="none">
-            <path d="M90 330c45-10 95-8 140 6M88 352c45-10 95-8 140 6M86 374c45-10 95-8 140 6M84 396c45-10 95-8 140 6"/>
-            <path d="M430 330c-45-10-95-8-140 6M432 352c-45-10-95-8-140 6M434 374c-45-10-95-8-140 6M436 396c-45-10-95-8-140 6"/>
-          </g>
-          <path d="M268 328v70l8-8 8 8v-74" fill="#c79a3c"/>
+          <circle cx="260" cy="270" r="250" fill="url(#halo)"/>
+          <g fill="url(#ray)"><path d="M250 270 225 0h70l-25 270z"/><path d="M244 274 90 40l46-24 120 252z" opacity=".7"/><path d="M276 274 430 40l-46-24-120 252z" opacity=".7"/><path d="M238 282 0 170l16-40 228 140z" opacity=".45"/><path d="M282 282 520 170l-16-40-228 140z" opacity=".45"/></g>
+          <g fill="#f0d79a" opacity=".5"><circle cx="70" cy="70" r="1.6"/><circle cx="140" cy="40" r="1.2"/><circle cx="440" cy="70" r="1.6"/><circle cx="470" cy="160" r="1.2"/><circle cx="40" cy="210" r="1.2"/></g>
         </svg>
-        <div class="float f1"><svg><use href="#i-check"/></svg><div>Pagamento confirmado<small>Seu material já está liberado</small></div></div>
-        <div class="float f2"><svg style="color:#a57b25"><use href="#i-book"/></svg><div>PDF para ler e imprimir<small>Celular, tablet ou computador</small></div></div>
+        <img src="capas/a-jornada-da-comunhao.jpg" alt="Capa do devocional A Jornada da Comunhão: 150 Salmos, 150 dias de reflexão na presença de Deus" width="560" height="791">
       </div>
     </div>
-    <div class="now">
-      <div class="bolt"><svg><use href="#i-bolt"/></svg></div>
-      <div><b>Pagou, recebeu: acesso imediato</b><span>Assim que o pagamento é confirmado, o acesso chega no seu e-mail na hora: é só entrar na área de membros e baixar o PDF.</span></div>
-      <a class="btn gold" href="#materiais">Escolher material</a>
+
+    <div class="cal">
+      <h2>Comece em 1º de janeiro, termine em 30 de maio</h2>
+      <p>Um salmo por dia, sem pular nenhum, atravessando os cinco livros dos Salmos. Os dias são numerados, e não datados: se você começar em outro dia, ou perder algum, é só continuar de onde parou.</p>
+      <div class="months">
+        <div><b>Jan</b><span>Dias 1 a 31</span><i></i></div>
+        <div><b>Fev</b><span>Dias 32 a 59</span><i></i></div>
+        <div><b>Mar</b><span>Dias 60 a 90</span><i></i></div>
+        <div><b>Abr</b><span>Dias 91 a 120</span><i></i></div>
+        <div><b>Mai</b><span>Dias 121 a 150</span><i></i></div>
+      </div>
+      <div class="ends"><span>Salmo 1 · Raízes junto às águas</span><span>Salmo 150 · Todo ser que respira</span></div>
     </div>
   </section>
 
-  <section class="band alt" id="materiais">
+  <section class="band alt" id="por-dentro">
     <div class="wrap">
-      <div class="head">
-        <div><h2>Materiais disponíveis</h2>
-        <p class="lead" style="margin:0">Folheie antes de comprar: toque em <b>Ver prévia</b> para ler o resumo, o sumário completo e um trecho de cada material.</p></div>
+      <h2>Veja uma página por dentro</h2>
+      <p class="lead">Esta é a página do Dia 1, exatamente como está no devocional. Todos os 150 dias seguem o mesmo caminho.</p>
+      <div class="inside">
+        <figure class="pagefig">
+          <img src="capas/dia-1.jpg" alt="Página do Dia 1 do devocional: Raízes junto às águas, Salmo 1" width="871" height="1230" loading="lazy">
+          <figcaption>Dia 1 · Salmo 1 · página 5 de 169</figcaption>
+        </figure>
+        <div>
+          <ol class="parts">
+            <li><div><b>Título do dia e leitura</b><span>Qual salmo ler na sua Bíblia. Nos salmos longos, a porção indicada.</span></div></li>
+            <li><div><b>Versículo-chave</b><span>Na Almeida Revista e Atualizada, com a referência.</span></div></li>
+            <li><div><b>Contexto</b><span>Só o necessário: quem escreveu e em que situação, quando o próprio salmo informa.</span></div></li>
+            <li class="hl"><div><b>Reflexão com aplicação</b><span>A parte principal: o que o salmo diz e o que isso muda na sua vida hoje.</span></div></li>
+            <li><div><b>Frase em destaque</b><span>Uma frase curta para guardar no coração ao longo do dia.</span></div></li>
+            <li class="hl"><div><b>Cristo nos Salmos</b><span>Como o salmo aponta para Jesus, separando o que o Novo Testamento cita do que é ligação de tema.</span></div></li>
+            <li><div><b>Pergunta para refletir</b><span>Para responder com sinceridade diante do Senhor.</span></div></li>
+          </ol>
+          <div class="more">
+            <button class="btn ghost" data-open="1"><svg><use href="#i-book"/></svg>Ver o sumário</button>
+            <a class="btn buylink" href="#" target="_blank" rel="noopener"><svg><use href="#i-cart"/></svg>Quero o devocional</a>
+          </div>
+        </div>
       </div>
-      <div class="grid" id="produtos"></div>
-      <p class="note" id="aviso-exemplo">Os materiais acima são exemplos de como a vitrine fica. Nome, preço, prévia e link de pagamento de cada um são trocados em um só lugar do arquivo.</p>
     </div>
   </section>
 
   <section class="band">
     <div class="wrap">
-      <h2>O que você recebe</h2>
-      <p class="lead">Material pensado para quem quer entender a Bíblia de verdade, seja para o estudo pessoal, para o pequeno grupo ou para ensinar.</p>
-      <div class="bento">
-        <div class="big"><div class="ib"><svg><use href="#i-bolt"/></svg></div><h3>Acesso na hora</h3><p>Pagamento confirmado, material liberado. Sem esperar envio, sem frete, sem fila: você começa a estudar no mesmo minuto.</p></div>
-        <div><div class="ib"><svg><use href="#i-book"/></svg></div><h3>Fiel ao texto</h3><p>Tudo com a referência bíblica ao lado, para você conferir na sua própria Bíblia.</p></div>
-        <div><div class="ib"><svg><use href="#i-zoom"/></svg></div><h3>Contexto que ilumina</h3><p>Costumes, história e detalhes que passam despercebidos numa leitura rápida.</p></div>
-        <div><div class="ib"><svg><use href="#i-phone"/></svg></div><h3>Leia onde quiser</h3><p>PDF que abre no celular, no tablet e no computador, sem aplicativo especial.</p></div>
-        <div><div class="ib"><svg><use href="#i-print"/></svg></div><h3>Pode imprimir</h3><p>Imprima para anotar à mão, levar para a igreja ou estudar em grupo.</p></div>
-        <div class="big"><div class="ib"><svg><use href="#i-chat"/></svg></div><h3>Para refletir e ensinar</h3><p>Perguntas ao fim de cada capítulo, prontas para o seu devocional ou para conduzir uma conversa no pequeno grupo.</p></div>
+      <h2>Para quem é este devocional</h2>
+      <div class="cards">
+        <div><div class="ib"><svg><use href="#i-seed"/></svg></div><h3>Quem quer criar o hábito</h3><p>Uma página por dia é um passo pequeno o bastante para caber na rotina e firme o bastante para durar 150 dias.</p></div>
+        <div><div class="ib"><svg><use href="#i-redo"/></svg></div><h3>Quem já começou e parou</h3><p>Sem calendário rígido: os dias são numerados. Perdeu um? Continue de onde parou, sem culpa e sem atraso.</p></div>
+        <div><div class="ib"><svg><use href="#i-heart"/></svg></div><h3>Quem está numa fase difícil</h3><p>Os Salmos dão palavras para orar no choro, no medo e na alegria. Nenhum salmo fica de fora, nem os mais duros.</p></div>
+        <div><div class="ib"><svg><use href="#i-group"/></svg></div><h3>Quem lidera ou participa de um grupo</h3><p>A pergunta de cada dia abre conversas em células, discipulado e família.</p></div>
       </div>
     </div>
   </section>
 
-  <section class="band alt" id="como-comprar">
+  <section class="band alt">
+    <div class="wrap">
+      <h2>O que você recebe</h2>
+      <div class="get">
+        <ul class="getlist">
+          <li><svg><use href="#i-check"/></svg><div><b>150 dias de devocional</b><span>Todos os 150 salmos, do 1 ao 150, um por página, organizados nos cinco livros dos Salmos.</span></div></li>
+          <li><svg><use href="#i-check"/></svg><div><b>15 orações de abertura</b><span>A cada dez dias, uma oração ao Pai, ao Filho e ao Espírito Santo para consagrar o novo ciclo.</span></div></li>
+          <li><svg><use href="#i-check"/></svg><div><b>PDF para ler e imprimir</b><span>169 páginas que abrem no celular, no tablet e no computador. Imprima, se preferir papel.</span></div></li>
+          <li><svg><use href="#i-check"/></svg><div><b>Acesso imediato e para sempre</b><span>Pagamento confirmado, o acesso chega no seu e-mail. O material é seu, sem mensalidade.</span></div></li>
+        </ul>
+        <div class="anchor">
+          <span class="n" id="anchor-n"></span>
+          <span class="u">por dia de devocional</span>
+          <p id="anchor-p"></p>
+          <a class="btn gold buylink" href="#" target="_blank" rel="noopener"><svg><use href="#i-cart"/></svg>Quero começar a jornada</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="como-comprar">
     <div class="wrap">
       <h2>Como comprar, passo a passo</h2>
-      <p class="lead">É simples e leva poucos minutos. Você não precisa criar senha nem instalar nada.</p>
+      <p class="lead">Leva poucos minutos. Você não precisa instalar nada.</p>
       <ol class="steps">
-        <li><h3>Veja a prévia</h3><p>Leia o resumo, o sumário e um trecho, e escolha o material certo para você.</p></li>
-        <li><h3>Toque em Comprar</h3><p>Você vai para a página de pagamento segura da Cakto, com o cadeado no endereço, o nome do material e o valor à vista.</p></li>
-        <li><h3>Nome e e-mail</h3><p>Use um e-mail que você acessa sempre: é nele que chega o seu acesso.</p></li>
+        <li><h3>Toque em comprar</h3><p>Você vai para a página de pagamento segura da Cakto, com o nome do devocional e o valor à vista.</p></li>
+        <li><h3>Nome e e-mail</h3><p>Use um e-mail que você abre sempre: é nele que chega o seu acesso.</p></li>
         <li><h3>Pague como preferir</h3><p>Pix, cartão de crédito, PicPay, Google Pay ou Apple Pay.</p></li>
-        <li class="hl"><h3>Acesso liberado</h3><p>Pagamento confirmado em instantes: o acesso chega no seu e-mail, você entra na área de membros e baixa o PDF.</p></li>
+        <li><h3>Abra o e-mail</h3><p>O acesso chega assim que o pagamento é confirmado, em instantes no Pix e no cartão.</p></li>
+        <li class="hl"><h3>Comece a jornada</h3><p>Entre na área de membros, leia ali mesmo ou baixe o PDF.</p></li>
       </ol>
     </div>
   </section>
 
-  <section class="band" id="seguranca">
+  <section class="band alt" id="garantia">
     <div class="wrap safe">
       <div>
         <h2>Sua compra protegida</h2>
-        <p class="lead">Transparência em cada etapa, do clique ao download.</p>
+        <p class="lead">Transparência do clique ao download.</p>
         <ul class="list">
-          <li><span class="ib"><svg><use href="#i-lock"/></svg></span><div><b>Pagamento processado pela Cakto</b><span>Os dados do seu cartão são processados pela Cakto, plataforma especializada em produtos digitais, com criptografia. Nós não vemos nem guardamos esses dados.</span></div></li>
-          <li><span class="ib"><svg><use href="#i-eye"/></svg></span><div><b>Você conhece o material antes</b><span>Resumo, sumário completo e um trecho de cada material estão aqui na página, abertos a todos.</span></div></li>
-          <li><span class="ib"><svg><use href="#i-check"/></svg></span><div><b>Sem cobrança surpresa</b><span>Pagamento único. Nome do material, valor e forma de pagamento aparecem na tela antes da confirmação.</span></div></li>
-          <li><span class="ib"><svg><use href="#i-chat"/></svg></span><div><b>Atendimento de verdade</b><span>Qualquer dúvida ou problema com o acesso, fale com a gente pelo <a href="https://wa.me/5521988315509" target="_blank" rel="noopener">WhatsApp (21) 98831-5509</a> ou pelo e-mail <a href="mailto:palavraensinada01@gmail.com">palavraensinada01@gmail.com</a>.</span></div></li>
+          <li><span class="ib"><svg><use href="#i-lock"/></svg></span><div><b>Pagamento processado pela Cakto</b><span>Plataforma especializada em produtos digitais, com criptografia. Nós não vemos nem guardamos os dados do seu cartão.</span></div></li>
+          <li><span class="ib"><svg><use href="#i-eye"/></svg></span><div><b>Você viu o material antes</b><span>A página do Dia 1 e o sumário completo estão aqui, abertos a todos.</span></div></li>
+          <li><span class="ib"><svg><use href="#i-check"/></svg></span><div><b>Pagamento único</b><span>Sem mensalidade e sem cobrança surpresa. Valor e forma de pagamento aparecem antes da confirmação.</span></div></li>
+          <li><span class="ib"><svg><use href="#i-chat"/></svg></span><div><b>Atendimento de verdade</b><span>Dúvida ou problema com o acesso? Fale com a gente pelo <a href="https://wa.me/5521988315509" target="_blank" rel="noopener">WhatsApp (21) 98831-5509</a> ou pelo e-mail <a href="mailto:palavraensinada01@gmail.com">palavraensinada01@gmail.com</a>.</span></div></li>
         </ul>
       </div>
       <div class="seal">
         <div class="ring"><div><span><b>7</b>dias</span></div></div>
         <h3>Garantia incondicional</h3>
-        <p>Leia com calma. Se o material não for para você, peça o reembolso integral em até 7 dias após a compra, como garante o Código de Defesa do Consumidor (art. 49).</p>
+        <p>Leia com calma. Se o devocional não for para você, peça o reembolso integral em até 7 dias após a compra, como garante o Código de Defesa do Consumidor (art. 49).</p>
         <div class="pay" aria-label="Formas de pagamento"><span>Pix</span><span>Cartão de crédito</span><span>PicPay</span><span>Google Pay</span><span>Apple Pay</span></div>
       </div>
     </div>
   </section>
 
-  <section class="band alt" id="duvidas">
+  <section class="band" id="outros" hidden>
+    <div class="wrap">
+      <h2>Outros materiais</h2>
+      <div class="grid" id="produtos"></div>
+    </div>
+  </section>
+
+  <section class="band" id="duvidas">
     <div class="wrap">
       <h2 class="center">Dúvidas frequentes</h2>
       <div class="faq" id="faq"></div>
     </div>
   </section>
 
-  <section class="band">
+  <section class="band" style="padding-top:0">
     <div class="final">
-      <svg><use href="#logo"/></svg>
-      <h2>Continue aprendendo com a Palavra Ensinada</h2>
-      <p class="lead">Os vídeos despertam a curiosidade. Os materiais ajudam você a ir além.</p>
-      <a class="btn gold" href="#materiais">Escolher meu material</a>
+      <svg style="width:64px;height:64px;color:#d9b45f"><use href="#logo"/></svg>
+      <h2 style="color:#f0d79a">Sua jornada pelos Salmos começa com uma página</h2>
+      <p class="lead">Do Salmo 1 ao 150, um dia de cada vez, na presença de Deus.</p>
+      <div class="stack">
+        <div class="price" id="final-price"></div>
+        <a class="btn big gold buylink" href="#" target="_blank" rel="noopener"><svg><use href="#i-cart"/></svg>Quero começar a jornada</a>
+      </div>
     </div>
   </section>
 </main>
@@ -390,14 +436,15 @@ footer a{color:var(--soft)}
   </div>
 </footer>
 
+<div class="bar" id="bar" aria-hidden="true"><div class="price" id="bar-price"></div><a class="btn gold buylink" href="#" target="_blank" rel="noopener" tabindex="-1">Quero o meu</a></div>
 <a class="wa" href="https://wa.me/5521988315509" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg><use href="#i-chat"/></svg><span>Dúvidas? Fale no WhatsApp</span></a>
 
 <dialog id="prev" aria-labelledby="pv-t">
-  <div class="dh"><div class="mini"><svg><use href="#logo"/></svg></div><div><h3 id="pv-t"></h3><p id="pv-m"></p></div><button class="x" id="pv-x" aria-label="Fechar prévia">×</button></div>
+  <div class="dh"><img id="pv-img" alt=""><div><h3 id="pv-t"></h3><p id="pv-m"></p></div><button class="x" id="pv-x" aria-label="Fechar">×</button></div>
   <div class="tabs" role="tablist">
     <button role="tab" data-t="0" aria-selected="true">Resumo</button>
     <button role="tab" data-t="1" aria-selected="false">Sumário</button>
-    <button role="tab" data-t="2" aria-selected="false">Leia um trecho</button>
+    <button role="tab" data-t="2" aria-selected="false">Dia 1</button>
   </div>
   <div class="pane" id="pv-body"></div>
   <div class="df"><div class="price" id="pv-p"></div><div id="pv-b"></div></div>
@@ -406,110 +453,116 @@ footer a{color:var(--soft)}
 <script>
 {
 /* ======== EDITE AQUI ======== */
-const MODO_EXEMPLO = false; // true mostra o aviso de que os materiais são exemplos
-// Preço de lançamento: até a data "ate" (inclusive) vale o "lancamento" de cada produto; depois, o "preco".
+// Preço de lançamento: até a data "ate" (inclusive, horário de Brasília) vale o "lancamento"; depois, o "preco".
 const LANCAMENTO = { ate:"2026-12-31", rotulo:"Preço de lançamento de dezembro" };
-const CONTATO = {
-  email: "palavraensinada01@gmail.com",
-  whatsapp: "5521988315509", // só números: 55 + DDD + número
-  youtube: "",      // link do canal
-  instagram: ""     // link do perfil
-};
-// link = link de checkout do produto na Cakto (ex.: "https://pay.cakto.com.br/xxxxx"). Sem link, o botão aparece como "Em breve".
+const CONTATO = { email:"palavraensinada01@gmail.com", whatsapp:"5521988315509", youtube:"", instagram:"" };
+// O primeiro produto é o destaque da página. Os demais aparecem em "Outros materiais".
 const PRODUTOS = [
-  { tipo:"Devocional", titulo:"A Jornada da Comunhão", paginas:"169 páginas", destaque:"Lançamento",
-    preco:"19,99", lancamento:"9,99", de:"", link:"https://pay.cakto.com.br/h9m7jcq_1400642", capa:"capas/a-jornada-da-comunhao.jpg",
+  { tipo:"Devocional", titulo:"A Jornada da Comunhão", paginas:"169 páginas", dias:150,
+    preco:"19,99", lancamento:"9,99", link:"https://pay.cakto.com.br/h9m7jcq_1400642",
+    capa:"capas/a-jornada-da-comunhao.jpg", pagina:"capas/dia-1.jpg",
     resumo:"150 Salmos, 150 dias de reflexão na presença de Deus. Uma página por dia, com reflexão profunda, aplicação para a vida real e o salmo sempre apontando para Cristo.",
-    itens:["Todos os 150 salmos, um por dia, do 1 ao 150","Versículo-chave, contexto, reflexão e Cristo nos Salmos","Pergunta para meditar e oração a cada 10 dias"],
-    para:["Devocional diário","Quem quer ler os Salmos inteiros","Discipulado","Presente para alguém"],
-    sumario:[["Como fazer esta jornada","Um salmo por dia, em poucos minutos a sós com Deus","2"],
+    itens:["Todos os 150 salmos, um por dia, do 1 ao 150","Versículo-chave, contexto, reflexão e Cristo nos Salmos","Pergunta para refletir e oração a cada 10 dias"],
+    para:["Devocional diário","Quem já começou e parou","Discipulado e células","Família"],
+    sumario:[["Como fazer esta jornada","Um salmo por dia, a sós com Deus","2"],
       ["Livro I · Salmos 1 a 41","Raízes junto às águas · Quando o Senhor é o meu pastor · A alegria do perdão","4"],
       ["Livro II · Salmos 42 a 72","A alma que tem sede · Aquietai-vos · Cria em mim um coração puro","50"],
       ["Livro III · Salmos 73 a 89","Quase escorreguei · Um dia na tua casa","84"],
       ["Livro IV · Salmos 90 a 106","Ensina-nos a contar os nossos dias · Morar no esconderijo · Não te esqueças de nenhum benefício","102"],
       ["Livro V · Salmos 107 a 150","Uma lâmpada para cada passo · O Guarda que nunca dorme · Conhecido por inteiro","121"],
       ["Dia 150 · Todo ser que respira","O último salmo da jornada","168"],
-      ["Fim da jornada","Uma palavra final para continuar em comunhão","169"]],
-    trecho:{cap:"Dia 1 · Salmo 1", titulo:"Raízes junto às águas", html:`
-      <blockquote>“Antes, o seu prazer está na lei do SENHOR, e na sua lei medita de dia e de noite.” <span class="ref">Salmos 1.2</span></blockquote>
-      <p>Repare na sequência do versículo 1: andar, deter-se, assentar-se. O pecado raramente chega de uma vez. Primeiro a gente só ouve; depois para; por fim, se acomoda. Seja honesto diante do Senhor: que conselhos você tem ouvido todos os dias sem perceber que eles estão moldando o seu coração?</p>
-      <p>O bem-aventurado, porém, é definido pelo que ama: “o seu prazer está na lei do SENHOR”. Meditar, no hebraico, traz a ideia de murmurar, repetir a meia voz. Não é ler por obrigação; é saborear. <b>Ninguém tem prazer na Palavra sem ter prazer no Deus que fala por ela.</b></p>
-      <blockquote>Árvores não dão fruto à força. Dão fruto porque estão plantadas junto às águas.</blockquote>
-      <p>A árvore não se planta sozinha: alguém a colocou junto às águas. O fruto vem “no devido tempo”, e há estações em que parece que nada acontece; mas a folhagem não murcha…</p>`} }
+      ["Fim da jornada","Uma palavra final para continuar em comunhão","169"]] }
 ];
 const FAQ = [
-  ["Quando eu recebo o material?","Na hora. Assim que o pagamento é confirmado, o acesso é liberado e o link também chega no seu e-mail. O acesso à área de membros chega no seu e-mail logo após a confirmação, que no Pix e no cartão sai em instantes."],
-  ["Posso ver o material antes de comprar?","Pode. Toque em Ver prévia no material que você quer: aparecem o resumo, o sumário completo e um trecho de verdade do conteúdo."],
-  ["Não recebi o e-mail. E agora?","Confira as pastas de spam, lixo eletrônico e promoções, e veja se o e-mail foi digitado certo. Se ainda assim não encontrar, fale com a gente pelo WhatsApp (21) 98831-5509 ou pelo e-mail palavraensinada01@gmail.com que reenviamos."],
-  ["Preciso de algum aplicativo para ler?","Não. O PDF abre direto no celular, tablet ou computador. Você também pode salvar o arquivo e ler sem internet."],
-  ["Posso imprimir?","Pode. O material é seu para uso pessoal: imprima, anote e leve para o seu estudo ou pequeno grupo."],
-  ["Quais as formas de pagamento?","Pix, cartão de crédito, PicPay, Google Pay e Apple Pay. O pagamento é feito na Cakto, plataforma especializada em produtos digitais."],
-  ["É seguro comprar por aqui?","Sim. O pagamento acontece na Cakto, plataforma especializada em produtos digitais, com criptografia; os dados do seu cartão não passam por nós. E você ainda tem 7 dias de garantia."],
-  ["E se eu não gostar?","Você pode pedir o reembolso integral em até 7 dias após a compra, sem precisar explicar o motivo."],
-  ["Posso compartilhar o PDF com outras pessoas?","O material é para uso pessoal. Se ele abençoar alguém próximo, indique esta página: assim você ajuda o canal a continuar produzindo conteúdo."]
+  ["Quando eu recebo o devocional?","Na hora. Assim que o pagamento é confirmado (em instantes no Pix e no cartão), o acesso chega no seu e-mail. É só entrar na área de membros e ler ou baixar o PDF."],
+  ["Sou iniciante na Bíblia. Serve para mim?","Serve. Cada dia indica exatamente o que ler, explica o contexto quando ele importa e traz a aplicação em linguagem simples. Você só precisa da sua Bíblia."],
+  ["E se eu perder um dia?","Continue de onde parou. Os dias são numerados, e não datados: o devocional espera por você."],
+  ["Preciso começar em 1º de janeiro?","Não. Começando em 1º de janeiro, você termina em 30 de maio, mas pode começar em qualquer dia do ano."],
+  ["Quanto tempo leva por dia?","Uma página de devocional, mais a leitura do salmo na sua Bíblia. Nos salmos longos, como o 119, o devocional indica uma porção para o dia."],
+  ["Qual versão da Bíblia é usada?","Os versículos citados são da Almeida Revista e Atualizada (ARA). A numeração dos Salmos segue a Bíblia protestante, como nas Bíblias evangélicas."],
+  ["Dá para usar em grupo?","Dá. A pergunta de cada dia funciona bem para conversar em células, discipulado e família. O material é de uso pessoal: para cada participante ter o seu, indique esta página."],
+  ["Preciso de aplicativo para ler?","Não. O PDF abre no celular, tablet ou computador, e você pode imprimir."],
+  ["Quais as formas de pagamento?","Pix, cartão de crédito, PicPay, Google Pay e Apple Pay, na Cakto, plataforma especializada em produtos digitais."],
+  ["E se eu não gostar?","Peça o reembolso integral em até 7 dias após a compra, sem precisar explicar o motivo."],
+  ["Não recebi o e-mail. E agora?","Olhe as pastas de spam e promoções e confira se o e-mail foi digitado certo. Se não encontrar, fale com a gente pelo WhatsApp (21) 98831-5509 ou pelo e-mail palavraensinada01@gmail.com."]
 ];
 /* ============================ */
 
+const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const hoje=new Date(Date.now()-3*3600e3).toISOString().slice(0,10); // horário de Brasília
-const emLanc=p=>p.lancamento&&hoje<=LANCAMENTO.ate;
+const emLanc=p=>!!p.lancamento&&hoje<=LANCAMENTO.ate;
 const fimLanc=LANCAMENTO.ate.split("-").reverse().slice(0,2).join("/");
+const valor=p=>emLanc(p)?p.lancamento:p.preco;
+const num=s=>parseFloat(String(s).replace(".","").replace(",","."));
 const priceHtml=p=>emLanc(p)
   ?`<b>R$ ${esc(p.lancamento)}</b><em>lançamento até ${fimLanc} · depois R$ ${esc(p.preco)}</em>`
-  :`${p.de?`<s>De R$ ${esc(p.de)}</s>`:""}<b>R$ ${esc(p.preco)}</b><em>pagamento único · acesso imediato</em>`;
-const buyHtml=p=>p.link?`<a class="btn" href="${esc(p.link)}" target="_blank" rel="noopener"><svg><use href="#i-cart"/></svg>Comprar agora</a>`
-                       :`<span class="btn" aria-disabled="true">Em breve</span>`;
-document.getElementById("produtos").innerHTML=PRODUTOS.map((p,i)=>`
-  <article class="card">
-    <div class="show">${p.destaque?`<span class="tag">${esc(p.destaque)}</span>`:""}
-      ${p.capa?`<img class="book img" src="${esc(p.capa)}" alt="Capa de ${esc(p.titulo)}" loading="lazy">`:`<div class="book"><small>${esc(p.tipo)}</small><span>${esc(p.titulo)}</span><svg><use href="#logo"/></svg></div>`}</div>
-    <div class="body">
-      <div class="meta"><span>${esc(p.tipo)}</span><span>PDF</span><span>${esc(p.paginas)}</span></div>
-      <h3>${esc(p.titulo)}</h3>
-      <p class="sum">${esc(p.resumo)}</p>
-      <ul>${p.itens.map(t=>`<li><svg><use href="#i-check"/></svg><span>${esc(t)}</span></li>`).join("")}</ul>
-      <button class="peek" data-i="${i}"><svg><use href="#i-eye"/></svg>Ver prévia: resumo, sumário e trecho</button>
-      <div class="buy"><div class="price">${priceHtml(p)}</div>${buyHtml(p)}</div>
-    </div>
-  </article>`).join("");
-document.getElementById("faq").innerHTML=FAQ.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("");
-if(!MODO_EXEMPLO) document.getElementById("aviso-exemplo").remove();
-const promo=document.getElementById("promo");
-if(PRODUTOS.some(emLanc)){promo.querySelector("b").textContent=`${LANCAMENTO.rotulo}: R$ ${PRODUTOS.find(emLanc).lancamento}`;
-  promo.querySelector("span").textContent=`Válido até ${fimLanc}. Depois, R$ ${PRODUTOS.find(emLanc).preco}.`;}else promo.remove();
-if(PRODUTOS.length===1) document.getElementById("produtos").classList.add("one");
-document.getElementById("ano").textContent=new Date().getFullYear();
+  :`<b>R$ ${esc(p.preco)}</b><em>pagamento único · acesso imediato</em>`;
+const P=PRODUTOS[0];
 
-const dlg=document.getElementById("prev"), body=document.getElementById("pv-body"), tabs=[...dlg.querySelectorAll("[role=tab]")];
-let cur=0;
+/* preço e links do destaque */
+for(const id of ["hero-price","final-price","bar-price","pv-p"]) $(id).innerHTML=priceHtml(P);
+for(const a of document.querySelectorAll(".buylink")){ if(P.link){a.href=P.link;a.target="_blank";a.rel="noopener";} }
+const centavos=Math.ceil(num(valor(P))/P.dias*100);
+$("perday").textContent=`Menos de ${centavos} centavos por dia de devocional`;
+$("anchor-n").textContent=`${centavos}¢`;
+$("anchor-p").textContent=`R$ ${valor(P)} divididos pelos ${P.dias} dias da jornada dá menos de ${centavos} centavos por dia.`;
+
+/* faixa do lançamento com contagem */
+const promo=$("promo");
+if(emLanc(P)){
+  promo.querySelector("b").textContent=`${LANCAMENTO.rotulo}: R$ ${P.lancamento}`;
+  promo.querySelector("span").textContent=`Depois de ${fimLanc}, R$ ${P.preco}.`;
+  const fim=new Date(LANCAMENTO.ate+"T23:59:59-03:00").getTime();
+  const tick=()=>{const s=Math.max(0,Math.floor((fim-Date.now())/1000));const d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);
+    $("cd").textContent=s?`Termina em ${d?d+"d ":""}${h}h ${String(m).padStart(2,"0")}min`:"Último dia";};
+  tick();setInterval(tick,30000);
+}else promo.remove();
+
+/* outros materiais */
+const outros=PRODUTOS.slice(1);
+if(outros.length){
+  $("outros").hidden=false;
+  $("produtos").innerHTML=outros.map((p,i)=>`<article class="card"><div class="show">${p.capa?`<img src="${esc(p.capa)}" alt="Capa de ${esc(p.titulo)}" loading="lazy">`:""}</div>
+    <div class="body"><h3>${esc(p.titulo)}</h3><p>${esc(p.resumo||"")}</p>
+    <div class="buy"><div class="price">${priceHtml(p)}</div>${p.link?`<a class="btn" href="${esc(p.link)}" target="_blank" rel="noopener">Comprar</a>`:`<span class="btn" aria-disabled="true">Em breve</span>`}</div></div></article>`).join("");
+}
+
+/* dúvidas */
+$("faq").innerHTML=FAQ.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("");
+$("ano").textContent=new Date().getFullYear();
+const c=[];
+if(CONTATO.whatsapp){const n=CONTATO.whatsapp.replace(/^55/,"");c.push(`<a href="https://wa.me/${esc(CONTATO.whatsapp)}" target="_blank" rel="noopener">WhatsApp (${esc(n.slice(0,2))}) ${esc(n.slice(2,-4))}-${esc(n.slice(-4))}</a>`);}
+if(CONTATO.email) c.push(`<a href="mailto:${esc(CONTATO.email)}">${esc(CONTATO.email)}</a>`);
+if(CONTATO.youtube) c.push(`<a href="${esc(CONTATO.youtube)}" target="_blank" rel="noopener">YouTube</a>`);
+if(CONTATO.instagram) c.push(`<a href="${esc(CONTATO.instagram)}" target="_blank" rel="noopener">Instagram</a>`);
+$("contato").innerHTML=c.join(" · ");
+
+/* barra fixa: aparece depois que o botão da capa sai da tela */
+const bar=$("bar");
+const io=new IntersectionObserver(([e])=>{const on=!e.isIntersecting&&e.boundingClientRect.top<0;bar.classList.toggle("on",on);document.body.classList.toggle("baron",on);bar.setAttribute("aria-hidden",!on);});
+io.observe($("hero-buy"));
+
+/* prévia: resumo, sumário e Dia 1 */
+const dlg=$("prev"),body=$("pv-body"),tabs=[...dlg.querySelectorAll("[role=tab]")];
 const panes=[
   p=>`<p style="font-size:17px;color:var(--ink)">${esc(p.resumo)}</p>
       <h4>O que você vai encontrar</h4><ul style="list-style:none;padding:0;margin:0;display:grid;gap:8px">${p.itens.map(t=>`<li style="display:flex;gap:8px"><svg class="ic" style="color:var(--ok)"><use href="#i-check"/></svg>${esc(t)}</li>`).join("")}</ul>
       <h4>Ideal para</h4><div class="for">${p.para.map(t=>`<span>${esc(t)}</span>`).join("")}</div>
       <h4>Formato</h4><p>${esc(p.tipo)} em PDF · ${esc(p.paginas)} · abre no celular, tablet e computador · pode imprimir</p>`,
   p=>`<ol class="toc">${p.sumario.map(([t,s,pg])=>`<li><div><b>${esc(t)}</b><span>${esc(s)}</span></div><em>p. ${esc(pg)}</em></li>`).join("")}</ol>`,
-  p=>`<div class="page"><div class="cap"><span>${esc(p.trecho.cap)}</span><span>Palavra Ensinada</span></div><h5>${esc(p.trecho.titulo)}</h5>${p.trecho.html}</div>
-      <p class="more">O trecho continua no material completo.</p>`
+  p=>`<img class="pg" src="${esc(p.pagina)}" alt="Página do Dia 1">`
 ];
-const show=t=>{tabs.forEach((b,k)=>b.setAttribute("aria-selected",k===t));body.innerHTML=panes[t](PRODUTOS[cur]);body.scrollTop=0};
-const open=(i,t=0)=>{const p=PRODUTOS[cur=i];
-  document.getElementById("pv-t").textContent=p.titulo;
-  document.getElementById("pv-m").textContent=`${p.tipo} · PDF · ${p.paginas}`;
-  document.getElementById("pv-p").innerHTML=priceHtml(p);
-  document.getElementById("pv-b").innerHTML=buyHtml(p);
-  show(t); if(dlg.showModal) dlg.showModal(); else dlg.setAttribute("open","");};
-document.getElementById("produtos").addEventListener("click",e=>{const b=e.target.closest(".peek");if(b)open(+b.dataset.i)});
+const show=t=>{tabs.forEach((b,k)=>b.setAttribute("aria-selected",k===t));body.innerHTML=panes[t](P);body.scrollTop=0};
+const open=t=>{$("pv-t").textContent=P.titulo;$("pv-m").textContent=`${P.tipo} · PDF · ${P.paginas}`;$("pv-img").src=P.capa;
+  $("pv-b").innerHTML=P.link?`<a class="btn gold" href="${esc(P.link)}" target="_blank" rel="noopener"><svg><use href="#i-cart"/></svg>Quero começar a jornada</a>`:"";
+  show(t);if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","");};
+document.addEventListener("click",e=>{const b=e.target.closest("[data-open]");if(b)open(+b.dataset.open)});
 tabs.forEach((b,k)=>b.addEventListener("click",()=>show(k)));
-document.getElementById("pv-x").addEventListener("click",()=>dlg.close());
+$("pv-x").addEventListener("click",()=>dlg.close());
 dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
-
-const c=[];
-if(CONTATO.whatsapp){const n=CONTATO.whatsapp.replace(/^55/,"");c.push(`<a href="https://wa.me/${esc(CONTATO.whatsapp)}" target="_blank" rel="noopener">WhatsApp (${esc(n.slice(0,2))}) ${esc(n.slice(2,-4))}-${esc(n.slice(-4))}</a>`);}
-if(CONTATO.email) c.push(`<a href="mailto:${esc(CONTATO.email)}">${esc(CONTATO.email)}</a>`);
-if(CONTATO.youtube) c.push(`<a href="${esc(CONTATO.youtube)}" target="_blank" rel="noopener">YouTube</a>`);
-if(CONTATO.instagram) c.push(`<a href="${esc(CONTATO.instagram)}" target="_blank" rel="noopener">Instagram</a>`);
-document.getElementById("contato").innerHTML=c.join(" · ");
 }
 </script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
