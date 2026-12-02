@@ -138,9 +138,13 @@ nav a:hover{color:var(--ink);background:var(--band)}
 .getlist svg{width:22px;height:22px;color:var(--ok);margin-top:2px}
 .getlist b{display:block}.getlist span{color:var(--soft);font-size:15.5px}
 .anchor{border-radius:var(--r);background:linear-gradient(160deg,#1c2230,#2c3548);color:#efe9dc;padding:30px 26px;display:flex;flex-direction:column;justify-content:center;text-align:center;gap:6px}
-.anchor .n{font:700 clamp(44px,6vw,60px)/1 Cinzel,Georgia,serif;color:#f0d79a}
-.anchor .u{font-weight:700;font-size:17px}
-.anchor p{color:#c9c3b5;font-size:15.5px;margin:10px 0 18px}
+.anchor{border:1px solid rgba(240,215,154,.35)}
+.anchor .u{font:700 13px "Source Sans 3",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#f0d79a}
+.anchor .ap{line-height:1.05;margin:6px 0 2px}
+.anchor .ap s{display:block;font-size:17px;color:#9aa1b0}
+.anchor .ap b{font:700 clamp(46px,6vw,58px)/1.05 "Source Sans 3",sans-serif;color:#fff}
+.anchor .am{color:#c9c3b5;font-size:15px;margin-bottom:18px}
+.anchor .ad{display:inline-flex;align-self:center;margin-top:14px;padding:6px 14px;border-radius:99px;background:rgba(124,195,160,.14);color:#9fd9bb;font-weight:700;font-size:14.5px}
 @media(max-width:860px){.get{grid-template-columns:minmax(0,1fr)}}
 
 /* passo a passo */
@@ -358,10 +362,11 @@ dialog::backdrop{background:rgba(17,20,27,.6);backdrop-filter:blur(4px)}
           <li><svg><use href="#i-check"/></svg><div><b>Acesso imediato e para sempre</b><span>Pagamento confirmado, o acesso chega no seu e-mail. O material é seu, sem mensalidade.</span></div></li>
         </ul>
         <div class="anchor">
-          <span class="n" id="anchor-n"></span>
-          <span class="u">por dia de devocional</span>
-          <p id="anchor-p"></p>
+          <span class="u">Tudo isso por</span>
+          <div class="ap" id="anchor-p"></div>
+          <span class="am">pagamento único · acesso imediato</span>
           <a class="btn gold buylink" href="#" target="_blank" rel="noopener"><svg><use href="#i-cart"/></svg>Quero começar a jornada</a>
+          <span class="ad" id="anchor-n"></span>
         </div>
       </div>
     </div>
@@ -505,8 +510,8 @@ for(const id of ["hero-price","final-price","bar-price","pv-p"]) $(id).innerHTML
 for(const a of document.querySelectorAll(".buylink")){ if(P.link){a.href=P.link;a.target="_blank";a.rel="noopener";} }
 const centavos=Math.ceil(num(valor(P))/P.dias*100);
 $("perday").textContent=`Menos de ${centavos} centavos por dia de devocional`;
-$("anchor-n").textContent=`${centavos}¢`;
-$("anchor-p").textContent=`R$ ${valor(P)} divididos pelos ${P.dias} dias da jornada dá menos de ${centavos} centavos por dia.`;
+$("anchor-n").textContent=`Menos de ${centavos} centavos por dia`;
+$("anchor-p").innerHTML=(emLanc(P)?`<s>de R$ ${esc(P.preco)}</s>`:"")+`<b>R$ ${esc(valor(P))}</b>`;
 
 /* faixa do lançamento com contagem */
 const promo=$("promo");
