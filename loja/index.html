@@ -108,6 +108,7 @@ nav a:hover{color:var(--ink);background:var(--band)}
 .book{height:200px;aspect-ratio:3/4.1;position:relative;transform:perspective(900px) rotateY(-18deg);transition:transform .4s;border-radius:3px 10px 10px 3px;
   background:linear-gradient(110deg,#141925 0 7%,#2c3548 9%,#1c2230 60%,#252e42);box-shadow:16px 22px 30px -14px rgba(28,34,48,.7),inset -2px 0 0 rgba(255,255,255,.08);
   color:var(--gold3);display:flex;flex-direction:column;justify-content:space-between;padding:20px 14px 14px 22px;text-align:left}
+.book.img{padding:0;object-fit:cover;background:#1c2230;display:block}
 .card:hover .book{transform:perspective(900px) rotateY(-6deg)}
 .book::after{content:"";position:absolute;right:-7px;top:4px;bottom:4px;width:7px;border-radius:0 3px 3px 0;background:repeating-linear-gradient(#fbf6ea 0 2px,#e8dcc0 2px 3px)}
 .book small{font:700 10.5px/1 "Source Sans 3",sans-serif;color:var(--gold2)}
@@ -211,6 +212,11 @@ details p{color:var(--soft);padding:0 0 18px;margin:0}
 .final{max-width:1180px;margin:0 auto;border-radius:32px;background:radial-gradient(80% 120% at 50% 0,#2c3548,#1c2230 70%);color:#efe9dc;text-align:center;padding:clamp(44px,6vw,80px) 24px}
 .final .lead{color:#c9c3b5;margin-inline:auto}
 .final svg{width:64px;height:64px;color:#d9b45f}
+.promo{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 12px;max-width:1180px;margin:12px auto 0;width:calc(100% - 2*max(3vw,10px));padding:10px 18px;border-radius:16px;
+  background:linear-gradient(135deg,#e2c272,#c79a3c);color:#1c2230;text-decoration:none;text-align:center;font-size:15.5px}
+.promo b{font-weight:700}
+.grid.one{grid-template-columns:minmax(0,1fr);max-width:820px}
+@media(min-width:760px){.grid.one .card{flex-direction:row}.grid.one .show{width:42%;height:auto;min-height:100%;flex:none}.grid.one .book{height:250px}}
 footer{padding:36px max(5vw,18px) 44px;color:var(--soft);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid var(--line);padding-top:24px}
 footer a{color:var(--soft)}
@@ -244,6 +250,7 @@ footer a{color:var(--soft)}
   </div>
 </header>
 
+<a class="promo" id="promo" href="#materiais"><b></b><span></span></a>
 <main id="inicio">
   <section class="band hero">
     <div class="wrap hgrid">
@@ -293,7 +300,7 @@ footer a{color:var(--soft)}
     </div>
     <div class="now">
       <div class="bolt"><svg><use href="#i-bolt"/></svg></div>
-      <div><b>Pagou, recebeu: acesso imediato</b><span>Assim que o pagamento é confirmado, o material fica disponível na hora para baixar, e o link de acesso também chega no seu e-mail.</span></div>
+      <div><b>Pagou, recebeu: acesso imediato</b><span>Assim que o pagamento é confirmado, o acesso chega no seu e-mail na hora: é só entrar na área de membros e baixar o PDF.</span></div>
       <a class="btn gold" href="#materiais">Escolher material</a>
     </div>
   </section>
@@ -331,9 +338,9 @@ footer a{color:var(--soft)}
       <ol class="steps">
         <li><h3>Veja a prévia</h3><p>Leia o resumo, o sumário e um trecho, e escolha o material certo para você.</p></li>
         <li><h3>Toque em Comprar</h3><p>Você vai para a página de pagamento segura da Cakto, com o cadeado no endereço, o nome do material e o valor à vista.</p></li>
-        <li><h3>Nome e e-mail</h3><p>Use um e-mail que você acessa sempre: o link de acesso também chega nele.</p></li>
-        <li><h3>Pague como preferir</h3><p>Pix, cartão de crédito (com opção de parcelar) ou boleto bancário.</p></li>
-        <li class="hl"><h3>Acesso liberado</h3><p>Pagamento confirmado, material disponível na hora. No Pix e no cartão a confirmação sai em instantes; no boleto, após a compensação (até 3 dias úteis).</p></li>
+        <li><h3>Nome e e-mail</h3><p>Use um e-mail que você acessa sempre: é nele que chega o seu acesso.</p></li>
+        <li><h3>Pague como preferir</h3><p>Pix, cartão de crédito, PicPay, Google Pay ou Apple Pay.</p></li>
+        <li class="hl"><h3>Acesso liberado</h3><p>Pagamento confirmado em instantes: o acesso chega no seu e-mail, você entra na área de membros e baixa o PDF.</p></li>
       </ol>
     </div>
   </section>
@@ -354,7 +361,7 @@ footer a{color:var(--soft)}
         <div class="ring"><div><span><b>7</b>dias</span></div></div>
         <h3>Garantia incondicional</h3>
         <p>Leia com calma. Se o material não for para você, peça o reembolso integral em até 7 dias após a compra, como garante o Código de Defesa do Consumidor (art. 49).</p>
-        <div class="pay" aria-label="Formas de pagamento"><span>Pix</span><span>Cartão de crédito</span><span>Boleto</span></div>
+        <div class="pay" aria-label="Formas de pagamento"><span>Pix</span><span>Cartão de crédito</span><span>PicPay</span><span>Google Pay</span><span>Apple Pay</span></div>
       </div>
     </div>
   </section>
@@ -399,7 +406,9 @@ footer a{color:var(--soft)}
 <script>
 {
 /* ======== EDITE AQUI ======== */
-const MODO_EXEMPLO = true; // mude para false quando os materiais reais estiverem cadastrados
+const MODO_EXEMPLO = false; // true mostra o aviso de que os materiais são exemplos
+// Preço de lançamento: até a data "ate" (inclusive) vale o "lancamento" de cada produto; depois, o "preco".
+const LANCAMENTO = { ate:"2026-12-31", rotulo:"Preço de lançamento de dezembro" };
 const CONTATO = {
   email: "palavraensinada01@gmail.com",
   whatsapp: "5521988315509", // só números: 55 + DDD + número
@@ -408,63 +417,33 @@ const CONTATO = {
 };
 // link = link de checkout do produto na Cakto (ex.: "https://pay.cakto.com.br/xxxxx"). Sem link, o botão aparece como "Em breve".
 const PRODUTOS = [
-  { tipo:"E-book", titulo:"5 coisas que você talvez nunca percebeu em Êxodo", paginas:"42 páginas", destaque:"Do vídeo do canal",
-    preco:"19,90", de:"", link:"",
-    resumo:"As cinco descobertas do vídeo, agora com espaço para ir fundo: o contexto de cada passagem, as ligações com o resto da Bíblia e o que cada detalhe ensina para a vida hoje.",
-    itens:["As 5 descobertas explicadas passo a passo","Ligações com Gênesis, os Evangelhos e as cartas","Perguntas para reflexão em cada capítulo"],
-    para:["Estudo pessoal","Devocional","Pequenos grupos","Escola bíblica"],
-    sumario:[["Introdução","Por que ler Êxodo devagar","3"],
-      ["A noite na hospedaria","Êxodo 4:24-26 · Zípora e o sinal da aliança","6"],
-      ["O dedo de Deus","Êxodo 8:19 e 31:18 · dos magos às tábuas da Lei","13"],
-      ["O pão que não estragava no sábado","Êxodo 16 · o maná e a dependência diária","20"],
-      ["O ouro do Egito","Êxodo 12, 32 e 35 · da idolatria à adoração","27"],
-      ["O rosto que brilhava","Êxodo 34:29-35 · a glória que Moisés não via","34"],
-      ["Conclusão e perguntas para o grupo","Revisão das cinco descobertas","40"]],
-    trecho:{cap:"Capítulo 1 · Êxodo 4:24-26", titulo:"A noite na hospedaria", html:`
-      <p>Moisés finalmente está a caminho do Egito. Ele já tinha visto a sarça ardente, já tinha recebido a missão e levava na mão a vara de Deus. Mas, no caminho, numa hospedaria, acontece algo que pouca gente lembra.</p>
-      <blockquote>“Encontrou-o o Senhor e o quis matar.” <span class="ref">Êxodo 4:24</span></blockquote>
-      <p>Parece estranho. O homem escolhido para libertar Israel corre risco de vida antes mesmo de chegar. E quem age naquele momento não é Moisés: é Zípora, sua esposa. Ela toma uma pedra afiada, circuncida o filho, e o texto conclui: “Assim, o Senhor o deixou.” <span class="ref">Êxodo 4:25-26</span></p>
-      <p>O relato é curto, e o texto não explica todos os detalhes. Mas o contexto ajuda: desde Abraão, a circuncisão era o sinal da aliança de Deus com o seu povo <span class="ref">Gênesis 17:10-11</span>. Moisés, que iria conduzir o povo da aliança, ainda não tinha cumprido esse sinal dentro da própria casa.</p>
-      <p>Perceba a seriedade disso: Deus estava prestes a usar Moisés diante de Faraó, mas antes tratou com algo dentro da tenda dele…</p>`} },
-  { tipo:"Apostila", titulo:"Panorama do Antigo Testamento", paginas:"84 páginas", destaque:"",
-    preco:"29,90", de:"", link:"",
-    resumo:"Uma visão de conjunto dos 39 livros do Antigo Testamento: quem escreveu, em que época, qual é o tema central de cada um e como todos se ligam numa única história que aponta para Cristo.",
-    itens:["Os 39 livros: autor, época e tema central","Linha do tempo de Abraão ao retorno do exílio","Quadros de revisão ao fim de cada parte"],
-    para:["Quem está começando","Escola bíblica","Professores","Estudo pessoal"],
-    sumario:[["Como ler o Antigo Testamento","A ordem dos livros e a linha do tempo","3"],
-      ["O Pentateuco","De Gênesis a Deuteronômio","9"],
-      ["Os livros históricos","De Josué a Ester","25"],
-      ["Os livros poéticos e de sabedoria","De Jó a Cantares","43"],
-      ["Os profetas maiores","Isaías, Jeremias, Lamentações, Ezequiel e Daniel","55"],
-      ["Os profetas menores","De Oseias a Malaquias","67"],
-      ["Entre os Testamentos","Os 400 anos até Jesus","79"]],
-    trecho:{cap:"Parte 1 · O Pentateuco", titulo:"Onde tudo começa", html:`
-      <p>Os cinco primeiros livros da Bíblia (Gênesis, Êxodo, Levítico, Números e Deuteronômio) formam o que os judeus chamam de <i>Torá</i>, a Lei. Eles contam a história desde a criação do mundo até o povo de Israel parado às margens do Jordão, pronto para entrar na terra prometida.</p>
-      <p>É aqui que estão as promessas que sustentam toda a Bíblia. Em Gênesis, Deus chama Abraão e diz: “em ti serão benditas todas as famílias da terra” <span class="ref">Gênesis 12:3</span>. Todo o restante do Antigo Testamento pode ser lido como a história dessa promessa sendo guardada, ameaçada e renovada.</p>
-      <blockquote>“Ouve, Israel, o Senhor, nosso Deus, é o único Senhor.” <span class="ref">Deuteronômio 6:4</span></blockquote>
-      <p>No quadro ao lado, você encontra cada livro do Pentateuco com o seu tema central, os personagens principais e o versículo-chave para memorizar…</p>`} },
-  { tipo:"Guia de estudo", titulo:"Personagens da Bíblia: o que o texto realmente diz", paginas:"64 páginas", destaque:"",
-    preco:"24,90", de:"", link:"",
-    resumo:"Doze personagens estudados direto no texto bíblico, separando o que a Bíblia diz do que a tradição acrescentou com o tempo. Cada estudo termina com perguntas prontas para o pequeno grupo.",
-    itens:["12 personagens estudados versículo a versículo","O que a Bíblia diz e o que foi acrescentado","Roteiro pronto para pequenos grupos"],
-    para:["Pequenos grupos","Líderes e professores","Estudo pessoal","Família"],
-    sumario:[["Abraão","O amigo de Deus","4"],["José","Do poço ao palácio","9"],["Moisés","O libertador relutante","14"],
-      ["Raabe e Rute","Estrangeiras na linhagem de Jesus","19"],["Davi","O pastor que virou rei","25"],["Elias","O profeta do Carmelo","30"],
-      ["Ester","Para um momento como este","35"],["Daniel","Fiel na Babilônia","40"],["Maria","A serva do Senhor","45"],
-      ["Pedro","Da negação ao Pentecostes","50"],["Paulo","O perseguidor alcançado","55"],["Perguntas para o grupo","Roteiro de 12 encontros","60"]],
-    trecho:{cap:"Estudo 5 · 1 Samuel 16", titulo:"Davi, o pastor que virou rei", html:`
-      <p>Quando Samuel chega à casa de Jessé para ungir o novo rei, os filhos passam um a um diante dele, e Deus não escolhe nenhum. O mais novo nem tinha sido chamado: estava no campo, cuidando das ovelhas <span class="ref">1 Samuel 16:10-11</span>.</p>
-      <blockquote>“O homem vê o exterior, porém o Senhor, o coração.” <span class="ref">1 Samuel 16:7</span></blockquote>
-      <p>E repare num detalhe: quando Davi finalmente chega, o texto descreve a aparência dele. Era ruivo, de belos olhos e de boa aparência <span class="ref">1 Samuel 16:12</span>. A mesma passagem que ensina que Deus olha o coração não esconde que Davi era bonito. A escolha não foi por causa disso, mas a Bíblia registra o detalhe com honestidade.</p>
-      <p>É assim em todo o guia: primeiro o que o texto diz, com a referência ao lado; depois o que isso significa para nós…</p>`} }
+  { tipo:"Devocional", titulo:"A Jornada da Comunhão", paginas:"169 páginas", destaque:"Lançamento",
+    preco:"19,99", lancamento:"9,99", de:"", link:"https://pay.cakto.com.br/h9m7jcq_1400642", capa:"capas/a-jornada-da-comunhao.jpg",
+    resumo:"150 Salmos, 150 dias de reflexão na presença de Deus. Uma página por dia, com reflexão profunda, aplicação para a vida real e o salmo sempre apontando para Cristo.",
+    itens:["Todos os 150 salmos, um por dia, do 1 ao 150","Versículo-chave, contexto, reflexão e Cristo nos Salmos","Pergunta para meditar e oração a cada 10 dias"],
+    para:["Devocional diário","Quem quer ler os Salmos inteiros","Discipulado","Presente para alguém"],
+    sumario:[["Como fazer esta jornada","Um salmo por dia, em poucos minutos a sós com Deus","2"],
+      ["Livro I · Salmos 1 a 41","Raízes junto às águas · Quando o Senhor é o meu pastor · A alegria do perdão","4"],
+      ["Livro II · Salmos 42 a 72","A alma que tem sede · Aquietai-vos · Cria em mim um coração puro","50"],
+      ["Livro III · Salmos 73 a 89","Quase escorreguei · Um dia na tua casa","84"],
+      ["Livro IV · Salmos 90 a 106","Ensina-nos a contar os nossos dias · Morar no esconderijo · Não te esqueças de nenhum benefício","102"],
+      ["Livro V · Salmos 107 a 150","Uma lâmpada para cada passo · O Guarda que nunca dorme · Conhecido por inteiro","121"],
+      ["Dia 150 · Todo ser que respira","O último salmo da jornada","168"],
+      ["Fim da jornada","Uma palavra final para continuar em comunhão","169"]],
+    trecho:{cap:"Dia 1 · Salmo 1", titulo:"Raízes junto às águas", html:`
+      <blockquote>“Antes, o seu prazer está na lei do SENHOR, e na sua lei medita de dia e de noite.” <span class="ref">Salmos 1.2</span></blockquote>
+      <p>Repare na sequência do versículo 1: andar, deter-se, assentar-se. O pecado raramente chega de uma vez. Primeiro a gente só ouve; depois para; por fim, se acomoda. Seja honesto diante do Senhor: que conselhos você tem ouvido todos os dias sem perceber que eles estão moldando o seu coração?</p>
+      <p>O bem-aventurado, porém, é definido pelo que ama: “o seu prazer está na lei do SENHOR”. Meditar, no hebraico, traz a ideia de murmurar, repetir a meia voz. Não é ler por obrigação; é saborear. <b>Ninguém tem prazer na Palavra sem ter prazer no Deus que fala por ela.</b></p>
+      <blockquote>Árvores não dão fruto à força. Dão fruto porque estão plantadas junto às águas.</blockquote>
+      <p>A árvore não se planta sozinha: alguém a colocou junto às águas. O fruto vem “no devido tempo”, e há estações em que parece que nada acontece; mas a folhagem não murcha…</p>`} }
 ];
 const FAQ = [
-  ["Quando eu recebo o material?","Na hora. Assim que o pagamento é confirmado, o acesso é liberado e o link também chega no seu e-mail. No Pix e no cartão a confirmação sai em instantes; no boleto, após a compensação, que pode levar até 3 dias úteis."],
+  ["Quando eu recebo o material?","Na hora. Assim que o pagamento é confirmado, o acesso é liberado e o link também chega no seu e-mail. O acesso à área de membros chega no seu e-mail logo após a confirmação, que no Pix e no cartão sai em instantes."],
   ["Posso ver o material antes de comprar?","Pode. Toque em Ver prévia no material que você quer: aparecem o resumo, o sumário completo e um trecho de verdade do conteúdo."],
   ["Não recebi o e-mail. E agora?","Confira as pastas de spam, lixo eletrônico e promoções, e veja se o e-mail foi digitado certo. Se ainda assim não encontrar, fale com a gente pelo WhatsApp (21) 98831-5509 ou pelo e-mail palavraensinada01@gmail.com que reenviamos."],
   ["Preciso de algum aplicativo para ler?","Não. O PDF abre direto no celular, tablet ou computador. Você também pode salvar o arquivo e ler sem internet."],
   ["Posso imprimir?","Pode. O material é seu para uso pessoal: imprima, anote e leve para o seu estudo ou pequeno grupo."],
-  ["Quais as formas de pagamento?","Pix, cartão de crédito (com opção de parcelamento, conforme a plataforma) e boleto bancário."],
+  ["Quais as formas de pagamento?","Pix, cartão de crédito, PicPay, Google Pay e Apple Pay. O pagamento é feito na Cakto, plataforma especializada em produtos digitais."],
   ["É seguro comprar por aqui?","Sim. O pagamento acontece na Cakto, plataforma especializada em produtos digitais, com criptografia; os dados do seu cartão não passam por nós. E você ainda tem 7 dias de garantia."],
   ["E se eu não gostar?","Você pode pedir o reembolso integral em até 7 dias após a compra, sem precisar explicar o motivo."],
   ["Posso compartilhar o PDF com outras pessoas?","O material é para uso pessoal. Se ele abençoar alguém próximo, indique esta página: assim você ajuda o canal a continuar produzindo conteúdo."]
@@ -472,13 +451,18 @@ const FAQ = [
 /* ============================ */
 
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const priceHtml=p=>`${p.de?`<s>De R$ ${esc(p.de)}</s>`:""}<b>R$ ${esc(p.preco)}</b><em>pagamento único · acesso imediato</em>`;
+const hoje=new Date(Date.now()-3*3600e3).toISOString().slice(0,10); // horário de Brasília
+const emLanc=p=>p.lancamento&&hoje<=LANCAMENTO.ate;
+const fimLanc=LANCAMENTO.ate.split("-").reverse().slice(0,2).join("/");
+const priceHtml=p=>emLanc(p)
+  ?`<b>R$ ${esc(p.lancamento)}</b><em>lançamento até ${fimLanc} · depois R$ ${esc(p.preco)}</em>`
+  :`${p.de?`<s>De R$ ${esc(p.de)}</s>`:""}<b>R$ ${esc(p.preco)}</b><em>pagamento único · acesso imediato</em>`;
 const buyHtml=p=>p.link?`<a class="btn" href="${esc(p.link)}" target="_blank" rel="noopener"><svg><use href="#i-cart"/></svg>Comprar agora</a>`
                        :`<span class="btn" aria-disabled="true">Em breve</span>`;
 document.getElementById("produtos").innerHTML=PRODUTOS.map((p,i)=>`
   <article class="card">
     <div class="show">${p.destaque?`<span class="tag">${esc(p.destaque)}</span>`:""}
-      <div class="book"><small>${esc(p.tipo)}</small><span>${esc(p.titulo)}</span><svg><use href="#logo"/></svg></div></div>
+      ${p.capa?`<img class="book img" src="${esc(p.capa)}" alt="Capa de ${esc(p.titulo)}" loading="lazy">`:`<div class="book"><small>${esc(p.tipo)}</small><span>${esc(p.titulo)}</span><svg><use href="#logo"/></svg></div>`}</div>
     <div class="body">
       <div class="meta"><span>${esc(p.tipo)}</span><span>PDF</span><span>${esc(p.paginas)}</span></div>
       <h3>${esc(p.titulo)}</h3>
@@ -490,6 +474,10 @@ document.getElementById("produtos").innerHTML=PRODUTOS.map((p,i)=>`
   </article>`).join("");
 document.getElementById("faq").innerHTML=FAQ.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("");
 if(!MODO_EXEMPLO) document.getElementById("aviso-exemplo").remove();
+const promo=document.getElementById("promo");
+if(PRODUTOS.some(emLanc)){promo.querySelector("b").textContent=`${LANCAMENTO.rotulo}: R$ ${PRODUTOS.find(emLanc).lancamento}`;
+  promo.querySelector("span").textContent=`Válido até ${fimLanc}. Depois, R$ ${PRODUTOS.find(emLanc).preco}.`;}else promo.remove();
+if(PRODUTOS.length===1) document.getElementById("produtos").classList.add("one");
 document.getElementById("ano").textContent=new Date().getFullYear();
 
 const dlg=document.getElementById("prev"), body=document.getElementById("pv-body"), tabs=[...dlg.querySelectorAll("[role=tab]")];
