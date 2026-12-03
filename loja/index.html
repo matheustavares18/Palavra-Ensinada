@@ -70,6 +70,7 @@ nav a:hover{color:var(--ink);background:var(--band)}
 .sample{display:flex;flex-wrap:wrap;gap:14px 18px;align-items:center;justify-content:space-between;margin:28px auto 0;padding:18px 20px;border-radius:18px;background:var(--paper);border:1px solid var(--line);box-shadow:var(--sh);max-width:760px}
 .sample p{margin:0;font-size:16px;line-height:1.45;color:var(--ink);flex:1 1 300px}.sample p b{display:block;font-size:17px}.sample p span{color:var(--soft)}
 .sample a{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border-radius:999px;border:1.5px solid var(--ink);color:var(--ink);font:700 15px "Source Sans 3",sans-serif;text-decoration:none;white-space:nowrap}.sample a:hover{background:var(--ink);color:var(--paper)}.sample a svg{width:18px;height:18px}
+.sample .acts{display:flex;flex-wrap:wrap;gap:10px}.sample a.share{border-color:#1f8f55;color:#1f8f55}.sample a.share:hover{background:#1f8f55;color:#fff}
 .bonus{display:flex;gap:12px;align-items:flex-start;margin:16px 0 4px;padding:14px 16px;border-radius:16px;background:#fff8e6;border:1px dashed #c79a3c;font-size:15px;line-height:1.45;color:var(--ink);max-width:560px}
 .bonus svg{width:22px;height:22px;flex:none;color:#a57b25;margin-top:1px}.bonus b{color:#7a5a18}
 .card .bmini{display:flex;gap:6px;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#7a5a18;background:#fff8e6;border-radius:10px;padding:6px 10px;text-align:center}
@@ -351,7 +352,7 @@ dialog::backdrop{background:rgba(17,20,27,.6);backdrop-filter:blur(4px)}
       <p class="lead" id="mat-lead">Toque em um material para ver as páginas por dentro antes de comprar.</p>
       <div class="picker"><p>Não sabe por onde começar?</p><div class="picks" id="picks"></div></div>
       <div class="grid" id="produtos"></div>
-      <div class="sample"><p><b>Amostra grátis: 12 páginas reais</b><span>Um pedaço de cada material: o Dia 1 da Jornada, Gênesis e Mateus da Bíblia Explicada, Gênesis do Enxergando Jesus e o capítulo 1 de Quando o Céu Desce. Sem cadastro, é só baixar.</span></p><a href="amostra-gratis.pdf" download="Palavra-Ensinada-amostra-gratis.pdf"><svg><use href="#i-down"/></svg>Baixar amostra (PDF)</a></div>
+      <div class="sample" id="amostra"><p><b>Amostra grátis: 12 páginas reais</b><span>Um pedaço de cada material: o Dia 1 da Jornada, Gênesis e Mateus da Bíblia Explicada, Gênesis do Enxergando Jesus e o capítulo 1 de Quando o Céu Desce. Sem cadastro, é só baixar.</span></p><div class="acts"><a href="amostra-gratis.pdf" download="Palavra-Ensinada-amostra-gratis.pdf"><svg><use href="#i-down"/></svg>Baixar amostra (PDF)</a><a class="share" href="https://wa.me/?text=Olha%20que%20b%C3%AAn%C3%A7%C3%A3o%3A%20estudos%20b%C3%ADblicos%20em%20PDF%20do%20canal%20Palavra%20Ensinada.%20D%C3%A1%20para%20baixar%20uma%20amostra%20gr%C3%A1tis%20com%2012%20p%C3%A1ginas%20reais%2C%20sem%20cadastro%3A%20https%3A//palavra-ensinada.vercel.app/%23amostra" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>Enviar para um amigo</a></div></div>
     </div>
   </section>
 
