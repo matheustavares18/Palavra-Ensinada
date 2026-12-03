@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A Jornada da Comunhão · 150 dias nos Salmos · Palavra Ensinada</title>
-<meta name="description" content="Devocional em PDF do canal Palavra Ensinada: 150 dias nos Salmos, uma página por dia. Acesso imediato, Pix ou cartão e garantia de 7 dias.">
+<meta name="description" content="Materiais em PDF do canal Palavra Ensinada: A Jornada da Comunhão (150 dias nos Salmos), A Bíblia Explicada, Enxergando Jesus em todos os livros e Quando o Céu Desce. Acesso imediato, Pix ou cartão e garantia de 7 dias.">
 <meta property="og:title" content="A Jornada da Comunhão · 150 dias nos Salmos">
 <meta property="og:description" content="Uma página por dia, do Salmo 1 ao 150. Devocional em PDF do canal Palavra Ensinada, com acesso imediato.">
 <meta property="og:type" content="website">
@@ -190,6 +190,21 @@ details p{color:var(--soft);padding:0 0 18px;margin:0}
 .card .body p{color:var(--soft);font-size:15.5px;margin:0}
 .card .buy{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:14px}
 .card .price b{font-size:26px}
+.card .show{position:relative;width:100%;border:0;cursor:pointer;font:inherit;color:inherit;height:240px;padding:0}
+.card .show img{height:190px;width:auto;transition:transform .25s}
+.card .show:hover img{transform:translateY(-4px)}
+.card .duo{display:flex;align-items:center}
+.card .duo img{height:170px}.card .duo img+img{margin-left:-46px;transform:translateY(14px)}
+.card .show:hover .duo img+img{transform:translateY(10px)}
+.badge{position:absolute;top:14px;left:14px;background:var(--navy);color:var(--gold3);font-weight:700;font-size:13px;border-radius:99px;padding:5px 12px}
+.tag{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+.card h3{font-size:20px;margin:0}
+.peek{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;border:0;background:none;padding:6px 0;min-height:40px;color:var(--ink);font:700 15px "Source Sans 3",sans-serif;cursor:pointer;text-decoration:underline;text-decoration-color:var(--gold2);text-underline-offset:4px}
+.peek svg{width:18px;height:18px;color:var(--gold)}
+.card .buy{flex-direction:column;align-items:stretch}.card .buy .btn{min-height:48px;width:100%}
+.alsolink{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-weight:700;color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold2);text-underline-offset:4px}
+.pages{display:grid;gap:16px}
+.pages figure{margin:0}.pages figcaption{text-align:center;font-size:13.5px;color:var(--soft);margin-top:8px}
 
 .final{max-width:1180px;margin:0 auto;border-radius:32px;background:radial-gradient(80% 120% at 50% 0,#2c3548,#1c2230 70%);color:#efe9dc;text-align:center;padding:clamp(44px,6vw,80px) 24px}
 .final .lead{color:#c9c3b5;margin-inline:auto}
@@ -257,12 +272,12 @@ dialog::backdrop{background:rgba(17,20,27,.6);backdrop-filter:blur(4px)}
   <div class="top">
     <a class="brand" href="#inicio" aria-label="Palavra Ensinada, início"><span class="lg"><svg><use href="#logo"/></svg></span><b>Palavra Ensinada</b></a>
     <nav aria-label="Seções">
-      <a href="#por-dentro">Por dentro</a><a href="#como-comprar">Como comprar</a><a href="#garantia">Garantia</a><a href="#duvidas">Dúvidas</a>
+      <a href="#materiais">Materiais</a><a href="#por-dentro">Por dentro</a><a href="#como-comprar">Como comprar</a><a href="#garantia">Garantia</a><a href="#duvidas">Dúvidas</a>
       <a class="btn sm buylink" href="#comprar">Quero o meu</a>
     </nav>
   </div>
 </header>
-<a class="promo" id="promo" href="#comprar"><b></b><span></span><span class="cd" id="cd"></span></a>
+<a class="promo" id="promo" href="#materiais"><b></b><span></span><span class="cd" id="cd"></span></a>
 
 <main id="inicio">
   <section class="band hero" id="comprar">
@@ -282,6 +297,7 @@ dialog::backdrop{background:rgba(17,20,27,.6);backdrop-filter:blur(4px)}
           <li><svg><use href="#i-shield"/></svg>Garantia de 7 dias</li>
           <li><svg><use href="#i-book"/></svg>PDF · 169 páginas</li>
         </ul>
+        <a class="alsolink" href="#materiais" id="alsolink">Veja também os outros materiais do canal ↓</a>
       </div>
       <div class="stage">
         <svg class="rays" viewBox="0 0 520 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -331,7 +347,7 @@ dialog::backdrop{background:rgba(17,20,27,.6);backdrop-filter:blur(4px)}
             <li><div><b>Pergunta para refletir</b><span>Para responder com sinceridade diante do Senhor.</span></div></li>
           </ol>
           <div class="more">
-            <button class="btn ghost" data-open="1"><svg><use href="#i-book"/></svg>Ver o sumário</button>
+            <button class="btn ghost" data-open="0" data-tab="1"><svg><use href="#i-book"/></svg>Ver o sumário</button>
             <a class="btn buylink" href="#" target="_blank" rel="noopener"><svg><use href="#i-cart"/></svg>Quero o devocional</a>
           </div>
         </div>
@@ -372,28 +388,36 @@ dialog::backdrop{background:rgba(17,20,27,.6);backdrop-filter:blur(4px)}
     </div>
   </section>
 
-  <section class="band" id="como-comprar">
+  <section class="band" id="materiais">
+    <div class="wrap">
+      <h2>Todos os materiais do canal</h2>
+      <p class="lead" id="mat-lead">Toque em um material para ver as páginas por dentro antes de comprar.</p>
+      <div class="grid" id="produtos"></div>
+    </div>
+  </section>
+
+  <section class="band alt" id="como-comprar">
     <div class="wrap">
       <h2>Como comprar, passo a passo</h2>
       <p class="lead">Leva poucos minutos. Você não precisa instalar nada.</p>
       <ol class="steps">
-        <li><h3>Toque em comprar</h3><p>Você vai para a página de pagamento segura da Cakto, com o nome do devocional e o valor à vista.</p></li>
+        <li><h3>Toque em comprar</h3><p>Você vai para a página de pagamento segura da Cakto, com o nome do material e o valor à vista.</p></li>
         <li><h3>Nome e e-mail</h3><p>Use um e-mail que você abre sempre: é nele que chega o seu acesso.</p></li>
         <li><h3>Pague como preferir</h3><p>Pix, cartão de crédito, PicPay, Google Pay ou Apple Pay.</p></li>
         <li><h3>Abra o e-mail</h3><p>O acesso chega assim que o pagamento é confirmado, em instantes no Pix e no cartão.</p></li>
-        <li class="hl"><h3>Comece a jornada</h3><p>Entre na área de membros, leia ali mesmo ou baixe o PDF.</p></li>
+        <li class="hl"><h3>Comece a ler</h3><p>Entre na área de membros, leia ali mesmo ou baixe o PDF.</p></li>
       </ol>
     </div>
   </section>
 
-  <section class="band alt" id="garantia">
+  <section class="band" id="garantia">
     <div class="wrap safe">
       <div>
         <h2>Sua compra protegida</h2>
         <p class="lead">Transparência do clique ao download.</p>
         <ul class="list">
           <li><span class="ib"><svg><use href="#i-lock"/></svg></span><div><b>Pagamento processado pela Cakto</b><span>Plataforma especializada em produtos digitais, com criptografia. Nós não vemos nem guardamos os dados do seu cartão.</span></div></li>
-          <li><span class="ib"><svg><use href="#i-eye"/></svg></span><div><b>Você viu o material antes</b><span>A página do Dia 1 e o sumário completo estão aqui, abertos a todos.</span></div></li>
+          <li><span class="ib"><svg><use href="#i-eye"/></svg></span><div><b>Você viu o material antes</b><span>O sumário e páginas de verdade de cada material estão aqui, abertos a todos.</span></div></li>
           <li><span class="ib"><svg><use href="#i-check"/></svg></span><div><b>Pagamento único</b><span>Sem mensalidade e sem cobrança surpresa. Valor e forma de pagamento aparecem antes da confirmação.</span></div></li>
           <li><span class="ib"><svg><use href="#i-chat"/></svg></span><div><b>Atendimento de verdade</b><span>Dúvida ou problema com o acesso? Fale com a gente pelo <a href="https://wa.me/5521988315509" target="_blank" rel="noopener">WhatsApp (21) 98831-5509</a> ou pelo e-mail <a href="mailto:palavraensinada01@gmail.com">palavraensinada01@gmail.com</a>.</span></div></li>
         </ul>
@@ -401,20 +425,13 @@ dialog::backdrop{background:rgba(17,20,27,.6);backdrop-filter:blur(4px)}
       <div class="seal">
         <div class="ring"><div><span><b>7</b>dias</span></div></div>
         <h3>Garantia incondicional</h3>
-        <p>Leia com calma. Se o devocional não for para você, peça o reembolso integral em até 7 dias após a compra, como garante o Código de Defesa do Consumidor (art. 49).</p>
+        <p>Leia com calma. Se o material não for para você, peça o reembolso integral em até 7 dias após a compra, como garante o Código de Defesa do Consumidor (art. 49).</p>
         <div class="pay" aria-label="Formas de pagamento"><span>Pix</span><span>Cartão de crédito</span><span>PicPay</span><span>Google Pay</span><span>Apple Pay</span></div>
       </div>
     </div>
   </section>
 
-  <section class="band" id="outros" hidden>
-    <div class="wrap">
-      <h2>Outros materiais</h2>
-      <div class="grid" id="produtos"></div>
-    </div>
-  </section>
-
-  <section class="band" id="duvidas">
+  <section class="band alt" id="duvidas">
     <div class="wrap">
       <h2 class="center">Dúvidas frequentes</h2>
       <div class="faq" id="faq"></div>
@@ -449,7 +466,7 @@ dialog::backdrop{background:rgba(17,20,27,.6);backdrop-filter:blur(4px)}
   <div class="tabs" role="tablist">
     <button role="tab" data-t="0" aria-selected="true">Resumo</button>
     <button role="tab" data-t="1" aria-selected="false">Sumário</button>
-    <button role="tab" data-t="2" aria-selected="false">Dia 1</button>
+    <button role="tab" data-t="2" aria-selected="false" id="tab-pg">Páginas</button>
   </div>
   <div class="pane" id="pv-body"></div>
   <div class="df"><div class="price" id="pv-p"></div><div id="pv-b"></div></div>
@@ -461,11 +478,14 @@ dialog::backdrop{background:rgba(17,20,27,.6);backdrop-filter:blur(4px)}
 // Preço de lançamento: até a data "ate" (inclusive, horário de Brasília) vale o "lancamento"; depois, o "preco".
 const LANCAMENTO = { ate:"2026-12-31", rotulo:"Preço de lançamento de dezembro" };
 const CONTATO = { email:"palavraensinada01@gmail.com", whatsapp:"5521988315509", youtube:"", instagram:"" };
-// O primeiro produto é o destaque da página. Os demais aparecem em "Outros materiais".
+// O primeiro produto é o destaque da página (capa, barra de compra). Todos aparecem em "Todos os materiais".
+// preco = preço normal; lancamento = preço até LANCAMENTO.ate; nota = frase embaixo do preço (opcional).
+// fotos = páginas de dentro: [imagem, legenda]. sumario = [título, detalhe, página].
 const PRODUTOS = [
   { tipo:"Devocional", titulo:"A Jornada da Comunhão", paginas:"169 páginas", dias:150,
     preco:"19,99", lancamento:"9,99", link:"https://pay.cakto.com.br/h9m7jcq_1400642",
-    capa:"capas/a-jornada-da-comunhao.jpg", pagina:"capas/dia-1.jpg",
+    capa:"capas/a-jornada-da-comunhao.jpg", fotos:[["capas/dia-1.jpg","Dia 1 · Salmo 1"]], rotuloFotos:"Dia 1", acao:"Quero começar a jornada",
+    card:"150 dias nos Salmos, uma página por dia: versículo-chave, contexto, reflexão, Cristo no salmo e uma pergunta para o dia.",
     resumo:"150 Salmos, 150 dias de reflexão na presença de Deus. Uma página por dia, com reflexão profunda, aplicação para a vida real e o salmo sempre apontando para Cristo.",
     itens:["Todos os 150 salmos, um por dia, do 1 ao 150","Versículo-chave, contexto, reflexão e Cristo nos Salmos","Pergunta para refletir e oração a cada 10 dias"],
     para:["Devocional diário","Quem já começou e parou","Discipulado e células","Família"],
@@ -476,11 +496,71 @@ const PRODUTOS = [
       ["Livro IV · Salmos 90 a 106","Ensina-nos a contar os nossos dias · Morar no esconderijo · Não te esqueças de nenhum benefício","102"],
       ["Livro V · Salmos 107 a 150","Uma lâmpada para cada passo · O Guarda que nunca dorme · Conhecido por inteiro","121"],
       ["Dia 150 · Todo ser que respira","O último salmo da jornada","168"],
-      ["Fim da jornada","Uma palavra final para continuar em comunhão","169"]] }
+      ["Fim da jornada","Uma palavra final para continuar em comunhão","169"]] },
+  { tipo:"Combo · 2 apostilas", titulo:"A Bíblia Explicada · Volumes 1 e 2", paginas:"148 páginas", destaque:"Melhor valor",
+    preco:"14,99", nota:"os 2 volumes · separados, R$ 19,98", link:"https://pay.cakto.com.br/sqm3tiv_1406119",
+    capas:["capas/biblia-explicada-vol1.jpg","capas/biblia-explicada-vol2.jpg"],
+    card:"Os 66 livros da Bíblia explicados, de Gênesis a Apocalipse: o Antigo e o Novo Testamento juntos, pelo menor preço.",
+    resumo:"Os dois volumes da apostila: os 66 livros da Bíblia explicados, de Gênesis a Apocalipse. Cada livro tem duas páginas: uma ficha com autor, data, destinatários, período, versículo-chave e fatos em destaque, e um resumo detalhado com contexto histórico e cultural, propósito e esboço.",
+    itens:["Volume 1 · Antigo Testamento: 39 livros, 87 páginas","Volume 2 · Novo Testamento: 27 livros, 61 páginas","Ficha e resumo de cada livro, com contexto e esboço","Linhas do tempo, mapas e páginas de introdução"],
+    para:["Ler a Bíblia inteira entendendo","Escola bíblica","Professores e líderes","Novos convertidos"],
+    sumario:[["Volume 1 · Antigo Testamento","Como a Bíblia foi formada · Pentateuco · Históricos · Poéticos · Profetas · Entre os Testamentos","87 p."],
+      ["Volume 2 · Novo Testamento","O mundo do NT · Evangelhos · Atos · Cartas de Paulo · Cartas gerais · Apocalipse","61 p."]],
+    fotos:[["capas/biblia-at-genesis.jpg","Volume 1 · ficha de Gênesis"],["capas/biblia-nt-mateus.jpg","Volume 2 · ficha de Mateus"],["capas/biblia-at-linha-do-tempo.jpg","Volume 1 · linha do tempo do Antigo Testamento"],["capas/biblia-nt-mapa.jpg","Volume 2 · as viagens de Paulo"]] },
+  { tipo:"Apostila", titulo:"A Bíblia Explicada · Vol. 1 · Antigo Testamento", paginas:"87 páginas",
+    preco:"19,99", lancamento:"9,99", link:"https://pay.cakto.com.br/39hdt6t_1406116",
+    capa:"capas/biblia-explicada-vol1.jpg",
+    card:"Os 39 livros do Antigo Testamento, de Gênesis a Malaquias, com ficha, contexto, propósito e esboço de cada um.",
+    resumo:"Os 39 livros do Antigo Testamento explicados, de Gênesis a Malaquias. Cada livro tem duas páginas: uma ficha com autor, data, destinatários, período, versículo-chave (ARA) e fatos em destaque, e um resumo detalhado com contexto histórico e cultural, propósito e esboço.",
+    itens:["Como a Bíblia foi formada e a grande história da Bíblia","Linha do tempo e mapa das terras bíblicas","Ficha e resumo de cada um dos 39 livros","O período entre os Testamentos"],
+    para:["Ler o Antigo Testamento entendendo","Escola bíblica","Professores e líderes","Estudo pessoal"],
+    sumario:[["Antes de começar","Como a Bíblia foi formada · A grande história · Linha do tempo · Mapa das terras bíblicas","3"],
+      ["Pentateuco","Gênesis a Deuteronômio","8"],["Livros históricos","Josué a Ester","18"],["Livros poéticos","Jó a Cantares","42"],
+      ["Profetas maiores","Isaías a Daniel","52"],["Profetas menores","Oseias a Malaquias","62"],["Depois de Malaquias","O período entre os Testamentos","86"]],
+    fotos:[["capas/biblia-at-genesis.jpg","Gênesis · a ficha do livro"],["capas/biblia-at-genesis-2.jpg","Gênesis · entendendo o livro"],["capas/biblia-at-linha-do-tempo.jpg","Linha do tempo do Antigo Testamento"]] },
+  { tipo:"Apostila", titulo:"A Bíblia Explicada · Vol. 2 · Novo Testamento", paginas:"61 páginas",
+    preco:"19,99", lancamento:"9,99", link:"https://pay.cakto.com.br/yeojihy_1406118",
+    capa:"capas/biblia-explicada-vol2.jpg",
+    card:"Os 27 livros do Novo Testamento, de Mateus a Apocalipse, com ficha, contexto, propósito e esboço de cada um.",
+    resumo:"Os 27 livros do Novo Testamento explicados, de Mateus a Apocalipse. Cada livro tem duas páginas: uma ficha com autor, data, destinatários, período, versículo-chave (ARA) e fatos em destaque, e um resumo detalhado com contexto histórico e cultural, propósito e esboço.",
+    itens:["O mundo do Novo Testamento e a linha do tempo","Mapa das viagens de Paulo","Ficha e resumo de cada um dos 27 livros","As principais linhas de interpretação do Apocalipse, com respeito"],
+    para:["Ler o Novo Testamento entendendo","Escola bíblica","Professores e líderes","Estudo pessoal"],
+    sumario:[["Antes de começar","O mundo do NT · Linha do tempo · Mapa das viagens de Paulo · Como o NT está organizado","3"],
+      ["Evangelhos","Mateus, Marcos, Lucas e João","7"],["História","Atos","15"],["Cartas de Paulo","Romanos a Filemom","17"],
+      ["Cartas gerais","Hebreus a Judas","43"],["Profecia","Apocalipse","59"]],
+    fotos:[["capas/biblia-nt-mateus.jpg","Mateus · a ficha do livro"],["capas/biblia-nt-mateus-2.jpg","Mateus · entendendo o livro"],["capas/biblia-nt-mapa.jpg","As viagens de Paulo"]] },
+  { tipo:"Estudo", titulo:"Enxergando Jesus em todos os livros", paginas:"137 páginas",
+    preco:"19,99", lancamento:"9,99", link:"https://pay.cakto.com.br/3d7kzj6_1406383",
+    capa:"capas/enxergando-jesus.jpg",
+    card:"Como Cristo é revelado em cada um dos 66 livros da Bíblia, de Gênesis a Apocalipse.",
+    resumo:"Jesus nunca foi o plano B de Deus: Ele sempre foi o plano central. A revelação de Cristo nos 66 livros da Bíblia, de Gênesis a Apocalipse, com profecias, figuras e o cumprimento no Novo Testamento.",
+    itens:["Os 66 livros, com 2 páginas cada","Como Cristo é revelado, o versículo-chave e onde ele se cumpre no Novo Testamento","Profecias, figuras e o quadro Da promessa ao cumprimento","Frase de impacto, pergunta para reflexão e oração em cada livro","Sumário com links para ir direto a qualquer livro"],
+    para:["Estudo pessoal","Escola bíblica","Professores e líderes","Pregadores"],
+    sumario:[["Antes de começar","Jesus nunca foi um plano B · Como ler este material","2"],
+      ["Gênesis","Jesus, a Semente prometida","5"],["Êxodo","Jesus, o Cordeiro pascal","7"],["Salmos","Jesus, o Rei, o Sofredor e o Sacerdote","43"],
+      ["Isaías","Jesus, o Servo sofredor","51"],["Mateus","Jesus, o Rei prometido","83"],["João","Jesus, o Verbo que se fez carne","89"],
+      ["Hebreus","Jesus, o Sumo Sacerdote superior a tudo","119"]],
+    fotos:[["capas/jesus-genesis.jpg","Gênesis · Jesus, a Semente prometida"],["capas/jesus-genesis-2.jpg","Gênesis · o fio do plano"],["capas/jesus-exodo.jpg","Êxodo · Jesus, o Cordeiro pascal"]] },
+  { tipo:"Apostila", titulo:"Quando o Céu Desce: a atuação do Espírito na História", paginas:"48 páginas",
+    preco:"14,99", lancamento:"9,99", link:"https://pay.cakto.com.br/35pj2vc_1406546",
+    capa:"capas/quando-o-ceu-desce.jpg",
+    card:"Dez avivamentos, de Samuel a Pyongyang: cinco nas Escrituras e cinco na história da Igreja.",
+    resumo:"Dez avivamentos, de Samuel a Pyongyang: cinco nas Escrituras e cinco na história da Igreja. Cada capítulo mostra o que Deus fez quando o Seu povo voltou para Ele e desperta em você a fome de buscar o mesmo.",
+    itens:["10 avivamentos: 3 no Antigo Testamento, 2 no Novo e 5 na história","Ficha ilustrada de cada avivamento: quando, onde, quem e versículo-chave","Frases de impacto, lição para hoje e perguntas para refletir","Espaço para anotações em cada capítulo"],
+    para:["Estudo pessoal","Células e pequenos grupos","Escola bíblica","Grupos de oração"],
+    sumario:[["Introdução","Quando o céu desce","3"],
+      ["1 · Samuel","O arrependimento em Mispá · 1 Samuel 7","5"],["2 · O rei Asa","A aliança renovada · 2 Crônicas 14 e 15","9"],
+      ["3 · O rei Josias","O Livro reencontrado · 2 Reis 22 e 23","13"],["4 · Pentecostes","O Espírito derramado · Atos 2","17"],
+      ["5 · Éfeso","A Palavra que prevalecia · Atos 19","21"],["6 · Os morávios","A oração que durou cem anos · 1727","26"],
+      ["7 · O Primeiro Grande Despertamento","Estados Unidos · 1730 a 1740","30"],["8 · O avivamento galês","País de Gales · 1904","34"],
+      ["9 · A Rua Azusa","Los Angeles · 1906","38"],["10 · Pyongyang","O “Pentecostes coreano” · 1907","42"],
+      ["Conclusão","O que os dez têm em comum","46"]],
+    fotos:[["capas/ceu-samuel.jpg","Capítulo 1 · a ficha do avivamento"],["capas/ceu-samuel-2.jpg","Capítulo 1 · quando a falta de Deus volta a doer"],["capas/ceu-samuel-3.jpg","Capítulo 1 · Mispá"]] }
 ];
 const FAQ = [
-  ["Quando eu recebo o devocional?","Na hora. Assim que o pagamento é confirmado (em instantes no Pix e no cartão), o acesso chega no seu e-mail. É só entrar na área de membros e ler ou baixar o PDF."],
-  ["Sou iniciante na Bíblia. Serve para mim?","Serve. Cada dia indica exatamente o que ler, explica o contexto quando ele importa e traz a aplicação em linguagem simples. Você só precisa da sua Bíblia."],
+  ["Quando eu recebo o material?","Na hora. Assim que o pagamento é confirmado (em instantes no Pix e no cartão), o acesso chega no seu e-mail. É só entrar na área de membros e ler ou baixar o PDF."],
+  ["Posso comprar mais de um material?","Pode. Cada material tem o seu botão de compra e todos chegam no mesmo e-mail. Para os dois volumes de A Bíblia Explicada, o combo sai mais em conta."],
+  ["Sou iniciante na Bíblia. Serve para mim?","Serve. Os materiais usam linguagem simples. No devocional, cada dia indica exatamente o que ler, explica o contexto quando ele importa e traz a aplicação em linguagem simples. Você só precisa da sua Bíblia."],
   ["E se eu perder um dia?","Continue de onde parou. Os dias são numerados, e não datados: o devocional espera por você."],
   ["Preciso começar em 1º de janeiro?","Não. Começando em 1º de janeiro, você termina em 30 de maio, mas pode começar em qualquer dia do ano."],
   ["Quanto tempo leva por dia?","Uma página de devocional, mais a leitura do salmo na sua Bíblia. Nos salmos longos, como o 119, o devocional indica uma porção para o dia."],
@@ -502,11 +582,11 @@ const valor=p=>emLanc(p)?p.lancamento:p.preco;
 const num=s=>parseFloat(String(s).replace(".","").replace(",","."));
 const priceHtml=p=>emLanc(p)
   ?`<b>R$ ${esc(p.lancamento)}</b><em>lançamento até ${fimLanc} · depois R$ ${esc(p.preco)}</em>`
-  :`<b>R$ ${esc(p.preco)}</b><em>pagamento único · acesso imediato</em>`;
+  :`<b>R$ ${esc(p.preco)}</b><em>${esc(p.nota||"pagamento único · acesso imediato")}</em>`;
 const P=PRODUTOS[0];
 
 /* preço e links do destaque */
-for(const id of ["hero-price","final-price","bar-price","pv-p"]) $(id).innerHTML=priceHtml(P);
+for(const id of ["hero-price","final-price","bar-price"]) $(id).innerHTML=priceHtml(P);
 for(const a of document.querySelectorAll(".buylink")){ if(P.link){a.href=P.link;a.target="_blank";a.rel="noopener";} }
 const centavos=Math.ceil(num(valor(P))/P.dias*100);
 $("perday").textContent=`Menos de ${centavos} centavos por dia de devocional`;
@@ -516,22 +596,23 @@ $("anchor-p").innerHTML=(emLanc(P)?`<s>de R$ ${esc(P.preco)}</s>`:"")+`<b>R$ ${e
 /* faixa do lançamento com contagem */
 const promo=$("promo");
 if(emLanc(P)){
-  promo.querySelector("b").textContent=`${LANCAMENTO.rotulo}: R$ ${P.lancamento}`;
-  promo.querySelector("span").textContent=`Depois de ${fimLanc}, R$ ${P.preco}.`;
+  promo.querySelector("b").textContent=`${LANCAMENTO.rotulo}: cada material por R$ ${P.lancamento}`;
+  promo.querySelector("span").textContent=`Depois de ${fimLanc}, o preço sobe.`;
+  $("mat-lead").textContent=`Até ${fimLanc}, cada material sai por R$ ${P.lancamento}, e os dois volumes de A Bíblia Explicada juntos por menos. Toque em um material para ver as páginas por dentro.`;
   const fim=new Date(LANCAMENTO.ate+"T23:59:59-03:00").getTime();
   const tick=()=>{const s=Math.max(0,Math.floor((fim-Date.now())/1000));const d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);
     $("cd").textContent=s?`Termina em ${d?d+"d ":""}${h}h ${String(m).padStart(2,"0")}min`:"Último dia";};
   tick();setInterval(tick,30000);
 }else promo.remove();
 
-/* outros materiais */
-const outros=PRODUTOS.slice(1);
-if(outros.length){
-  $("outros").hidden=false;
-  $("produtos").innerHTML=outros.map((p,i)=>`<article class="card"><div class="show">${p.capa?`<img src="${esc(p.capa)}" alt="Capa de ${esc(p.titulo)}" loading="lazy">`:""}</div>
-    <div class="body"><h3>${esc(p.titulo)}</h3><p>${esc(p.resumo||"")}</p>
-    <div class="buy"><div class="price">${priceHtml(p)}</div>${p.link?`<a class="btn" href="${esc(p.link)}" target="_blank" rel="noopener">Comprar</a>`:`<span class="btn" aria-disabled="true">Em breve</span>`}</div></div></article>`).join("");
-}
+/* todos os materiais */
+const capaHtml=p=>p.capas?`<span class="duo">${p.capas.map(c=>`<img src="${esc(c)}" alt="" loading="lazy">`).join("")}</span>`:(p.capa?`<img src="${esc(p.capa)}" alt="" loading="lazy">`:"");
+$("produtos").innerHTML=PRODUTOS.map((p,i)=>`<article class="card">
+  <button class="show" data-open="${i}" aria-label="Ver por dentro: ${esc(p.titulo)}">${capaHtml(p)}${p.destaque?`<span class="badge">${esc(p.destaque)}</span>`:""}</button>
+  <div class="body"><span class="tag">${esc(p.tipo)} · ${esc(p.paginas)}</span><h3>${esc(p.titulo)}</h3><p>${esc(p.card||p.resumo||"")}</p>
+  <button class="peek" data-open="${i}" data-tab="2"><svg><use href="#i-eye"/></svg>Ver páginas por dentro</button>
+  <div class="buy"><div class="price">${priceHtml(p)}</div>${p.link?`<a class="btn gold" href="${esc(p.link)}" target="_blank" rel="noopener">Comprar</a>`:`<span class="btn" aria-disabled="true">Em breve</span>`}</div></div></article>`).join("");
+if(PRODUTOS.length<2) $("alsolink").remove();
 
 /* dúvidas */
 $("faq").innerHTML=FAQ.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("");
@@ -555,14 +636,16 @@ const panes=[
       <h4>O que você vai encontrar</h4><ul style="list-style:none;padding:0;margin:0;display:grid;gap:8px">${p.itens.map(t=>`<li style="display:flex;gap:8px"><svg class="ic" style="color:var(--ok)"><use href="#i-check"/></svg>${esc(t)}</li>`).join("")}</ul>
       <h4>Ideal para</h4><div class="for">${p.para.map(t=>`<span>${esc(t)}</span>`).join("")}</div>
       <h4>Formato</h4><p>${esc(p.tipo)} em PDF · ${esc(p.paginas)} · abre no celular, tablet e computador · pode imprimir</p>`,
-  p=>`<ol class="toc">${p.sumario.map(([t,s,pg])=>`<li><div><b>${esc(t)}</b><span>${esc(s)}</span></div><em>p. ${esc(pg)}</em></li>`).join("")}</ol>`,
-  p=>`<img class="pg" src="${esc(p.pagina)}" alt="Página do Dia 1">`
+  p=>`<ol class="toc">${p.sumario.map(([t,s,pg])=>`<li><div><b>${esc(t)}</b><span>${esc(s)}</span></div><em>${/^\d+$/.test(pg)?"p. ":""}${esc(pg)}</em></li>`).join("")}</ol>`,
+  p=>`<div class="pages">${(p.fotos||[]).map(([src,leg])=>`<figure><img class="pg" src="${esc(src)}" alt="${esc(leg)}" loading="lazy"><figcaption>${esc(leg)}</figcaption></figure>`).join("")}</div>`
 ];
-const show=t=>{tabs.forEach((b,k)=>b.setAttribute("aria-selected",k===t));body.innerHTML=panes[t](P);body.scrollTop=0};
-const open=t=>{$("pv-t").textContent=P.titulo;$("pv-m").textContent=`${P.tipo} · PDF · ${P.paginas}`;$("pv-img").src=P.capa;
-  $("pv-b").innerHTML=P.link?`<a class="btn gold" href="${esc(P.link)}" target="_blank" rel="noopener"><svg><use href="#i-cart"/></svg>Quero começar a jornada</a>`:"";
+let atual=P;
+const show=t=>{tabs.forEach((b,k)=>b.setAttribute("aria-selected",k===t));body.innerHTML=panes[t](atual);body.scrollTop=0};
+const open=(i,t)=>{const p=atual=PRODUTOS[i];$("pv-t").textContent=p.titulo;$("pv-m").textContent=`${p.tipo} · PDF · ${p.paginas}`;$("pv-img").src=p.capa||p.capas[0];
+  $("tab-pg").textContent=p.rotuloFotos||"Páginas";$("pv-p").innerHTML=priceHtml(p);
+  $("pv-b").innerHTML=p.link?`<a class="btn gold" href="${esc(p.link)}" target="_blank" rel="noopener"><svg><use href="#i-cart"/></svg>${esc(p.acao||"Comprar")}</a>`:"";
   show(t);if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","");};
-document.addEventListener("click",e=>{const b=e.target.closest("[data-open]");if(b)open(+b.dataset.open)});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-open]");if(b)open(+b.dataset.open,+(b.dataset.tab||0))});
 tabs.forEach((b,k)=>b.addEventListener("click",()=>show(k)));
 $("pv-x").addEventListener("click",()=>dlg.close());
 dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
