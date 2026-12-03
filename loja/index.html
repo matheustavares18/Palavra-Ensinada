@@ -67,6 +67,9 @@ nav a:hover{color:var(--ink);background:var(--band)}
   background:linear-gradient(135deg,#e2c272,#c79a3c);color:#1c2230;text-decoration:none;text-align:center;font-size:15.5px}
 .promo b{font-weight:700}
 @media(max-width:600px){.promo{font-size:14px;padding:8px 12px;gap:2px 10px;border-radius:14px}.promo>span:not(.cd){display:none}}
+.sample{display:flex;flex-wrap:wrap;gap:14px 18px;align-items:center;justify-content:space-between;margin:28px auto 0;padding:18px 20px;border-radius:18px;background:var(--paper);border:1px solid var(--line);box-shadow:var(--sh);max-width:760px}
+.sample p{margin:0;font-size:16px;line-height:1.45;color:var(--ink);flex:1 1 300px}.sample p b{display:block;font-size:17px}.sample p span{color:var(--soft)}
+.sample a{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border-radius:999px;border:1.5px solid var(--ink);color:var(--ink);font:700 15px "Source Sans 3",sans-serif;text-decoration:none;white-space:nowrap}.sample a:hover{background:var(--ink);color:var(--paper)}.sample a svg{width:18px;height:18px}
 .bonus{display:flex;gap:12px;align-items:flex-start;margin:16px 0 4px;padding:14px 16px;border-radius:16px;background:#fff8e6;border:1px dashed #c79a3c;font-size:15px;line-height:1.45;color:var(--ink);max-width:560px}
 .bonus svg{width:22px;height:22px;flex:none;color:#a57b25;margin-top:1px}.bonus b{color:#7a5a18}
 .card .bmini{display:flex;gap:6px;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#7a5a18;background:#fff8e6;border-radius:10px;padding:6px 10px;text-align:center}
@@ -279,6 +282,7 @@ dialog::backdrop{background:rgba(17,20,27,.6);backdrop-filter:blur(4px)}
 .df .price b{font-size:24px}
 @media(max-width:560px){dialog{width:100vw;max-width:100vw;max-height:94vh;margin:auto 0 0;border-radius:24px 24px 0 0}}
 </style>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -290,6 +294,7 @@ dialog::backdrop{background:rgba(17,20,27,.6);backdrop-filter:blur(4px)}
   <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></g></symbol>
   <symbol id="i-phone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></g></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 8h6M9 11h4"/></g></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></g></symbol>
   <symbol id="i-eye" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g></symbol>
   <symbol id="i-cart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11h11l2-8H6.2"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/></g></symbol>
   <symbol id="i-chat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></g></symbol>
@@ -346,6 +351,7 @@ dialog::backdrop{background:rgba(17,20,27,.6);backdrop-filter:blur(4px)}
       <p class="lead" id="mat-lead">Toque em um material para ver as páginas por dentro antes de comprar.</p>
       <div class="picker"><p>Não sabe por onde começar?</p><div class="picks" id="picks"></div></div>
       <div class="grid" id="produtos"></div>
+      <div class="sample"><p><b>Amostra grátis: 8 páginas reais</b><span>Dia 1 da Jornada, Gênesis e Mateus da Bíblia Explicada. Sem cadastro, é só baixar.</span></p><a href="amostra-gratis.pdf" download="Palavra-Ensinada-amostra-gratis.pdf"><svg><use href="#i-down"/></svg>Baixar amostra (PDF)</a></div>
     </div>
   </section>
 
@@ -477,7 +483,7 @@ dialog::backdrop{background:rgba(17,20,27,.6);backdrop-filter:blur(4px)}
         <p class="lead">Transparência do clique ao download.</p>
         <ul class="list">
           <li><span class="ib"><svg><use href="#i-lock"/></svg></span><div><b>Pagamento processado pela Cakto</b><span>Plataforma especializada em produtos digitais, com criptografia. Nós não vemos nem guardamos os dados do seu cartão.</span></div></li>
-          <li><span class="ib"><svg><use href="#i-eye"/></svg></span><div><b>Você viu o material antes</b><span>O sumário e páginas de verdade de cada material estão aqui, abertos a todos.</span></div></li>
+          <li><span class="ib"><svg><use href="#i-eye"/></svg></span><div><b>Você viu o material antes</b><span>O sumário e páginas de verdade de cada material estão aqui, abertos a todos, e você pode baixar uma amostra grátis.</span></div></li>
           <li><span class="ib"><svg><use href="#i-check"/></svg></span><div><b>Pagamento único</b><span>Sem mensalidade e sem cobrança surpresa. Valor e forma de pagamento aparecem antes da confirmação.</span></div></li>
           <li><span class="ib"><svg><use href="#i-chat"/></svg></span><div><b>Atendimento de verdade</b><span>Dúvida ou problema com o acesso? Fale com a gente pelo <a href="https://wa.me/5521988315509" target="_blank" rel="noopener">WhatsApp (21) 98831-5509</a> ou pelo e-mail <a href="mailto:palavraensinada01@gmail.com">palavraensinada01@gmail.com</a>.</span></div></li>
         </ul>
@@ -569,7 +575,7 @@ const PRODUTOS = [
     sumario:[["Volume 1 · Antigo Testamento","Como a Bíblia foi formada · Pentateuco · Históricos · Poéticos · Profetas · Entre os Testamentos","87 p."],
       ["Volume 2 · Novo Testamento","O mundo do NT · Evangelhos · Atos · Cartas de Paulo · Cartas gerais · Apocalipse","61 p."]],
     fotos:[["capas/biblia-at-genesis.jpg","Volume 1 · ficha de Gênesis"],["capas/biblia-nt-mateus.jpg","Volume 2 · ficha de Mateus"],["capas/biblia-at-linha-do-tempo.jpg","Volume 1 · linha do tempo do Antigo Testamento"],["capas/biblia-nt-mapa.jpg","Volume 2 · as viagens de Paulo"]] },
-  { tipo:"Apostila", titulo:"A Bíblia Explicada · Vol. 1 · Antigo Testamento", paginas:"87 páginas",
+  { tipo:"Apostila", titulo:"A Bíblia Explicada · Vol. 1 · Antigo Testamento", paginas:"87 páginas", bonus:{preco:"5,00", mini:"No pagamento: + Vol. 2 por R$ 5,00"},
     preco:"19,99", lancamento:"9,99", link:"https://pay.cakto.com.br/39hdt6t_1406116",
     capa:"capas/biblia-explicada-vol1.jpg",
     card:"Os 39 livros do Antigo Testamento, de Gênesis a Malaquias, com ficha, contexto, propósito e esboço de cada um.",
@@ -580,7 +586,7 @@ const PRODUTOS = [
       ["Pentateuco","Gênesis a Deuteronômio","8"],["Livros históricos","Josué a Ester","18"],["Livros poéticos","Jó a Cantares","42"],
       ["Profetas maiores","Isaías a Daniel","52"],["Profetas menores","Oseias a Malaquias","62"],["Depois de Malaquias","O período entre os Testamentos","86"]],
     fotos:[["capas/biblia-at-genesis.jpg","Gênesis · a ficha do livro"],["capas/biblia-at-genesis-2.jpg","Gênesis · entendendo o livro"],["capas/biblia-at-linha-do-tempo.jpg","Linha do tempo do Antigo Testamento"]] },
-  { tipo:"Apostila", titulo:"A Bíblia Explicada · Vol. 2 · Novo Testamento", paginas:"61 páginas",
+  { tipo:"Apostila", titulo:"A Bíblia Explicada · Vol. 2 · Novo Testamento", paginas:"61 páginas", bonus:{preco:"5,00", mini:"No pagamento: + Vol. 1 por R$ 5,00"},
     preco:"19,99", lancamento:"9,99", link:"https://pay.cakto.com.br/yeojihy_1406118",
     capa:"capas/biblia-explicada-vol2.jpg",
     card:"Os 27 livros do Novo Testamento, de Mateus a Apocalipse, com ficha, contexto, propósito e esboço de cada um.",
@@ -692,7 +698,7 @@ $("produtos").innerHTML=PRODUTOS.map((p,i)=>`<article class="card">
   <button class="show" data-open="${i}" aria-label="Ver por dentro: ${esc(p.titulo)}">${capaHtml(p)}${p.destaque?`<span class="badge">${esc(p.destaque)}</span>`:""}${emLanc(p)?`<span class="off">-${Math.round((1-num(p.lancamento)/num(p.preco))*100)}%</span>`:""}</button>
   <div class="body"><span class="tag">${esc(p.tipo)} · ${esc(p.paginas)}</span><h3>${esc(p.titulo)}</h3><p>${esc(p.card||p.resumo||"")}</p>
   <button class="peek" data-open="${i}" data-tab="2"><svg><use href="#i-eye"/></svg>Ver páginas por dentro</button>
-  <div class="buy"><div class="price">${cardPrice(p)}</div>${p.bonus?`<span class="bmini"><svg class="ic"><use href="#i-gift"/></svg>No pagamento: + 1 estudo por R$ ${esc(p.bonus.preco)}</span>`:""}${p.link?`<a class="btn gold" href="${esc(p.link)}" target="_blank" rel="noopener"><svg><use href="#i-cart"/></svg>Comprar agora</a><span class="micro"><svg><use href="#i-lock"/></svg>Pix ou cartão · acesso imediato · garantia de 7 dias</span>`:`<span class="btn" aria-disabled="true">Em breve</span>`}</div></div></article>`).join("");
+  <div class="buy"><div class="price">${cardPrice(p)}</div>${p.bonus?`<span class="bmini"><svg class="ic"><use href="#i-gift"/></svg>${esc(p.bonus.mini||`No pagamento: + 1 estudo por R$ ${p.bonus.preco}`)}</span>`:""}${p.link?`<a class="btn gold" href="${esc(p.link)}" target="_blank" rel="noopener"><svg><use href="#i-cart"/></svg>Comprar agora</a><span class="micro"><svg><use href="#i-lock"/></svg>Pix ou cartão · acesso imediato · garantia de 7 dias</span>`:`<span class="btn" aria-disabled="true">Em breve</span>`}</div></div></article>`).join("");
 $("picks").innerHTML=PRODUTOS.map((p,i)=>p.pick?`<button class="pick" data-go="${i}">${esc(p.pick)} <b>→</b></button>`:"").join("");
 document.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(!b)return;const card=$("produtos").children[+b.dataset.go];
   card.scrollIntoView({behavior:"smooth",block:"center"});card.classList.remove("flash");void card.offsetWidth;card.classList.add("flash");});
