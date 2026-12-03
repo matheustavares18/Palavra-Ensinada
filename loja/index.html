@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A Jornada da Comunhão · 150 dias nos Salmos · Palavra Ensinada</title>
+<title>Palavra Ensinada · Materiais bíblicos em PDF</title>
 <meta name="description" content="Materiais em PDF do canal Palavra Ensinada: A Jornada da Comunhão (150 dias nos Salmos), A Bíblia Explicada, Enxergando Jesus em todos os livros e Quando o Céu Desce. Acesso imediato, Pix ou cartão e garantia de 7 dias.">
-<meta property="og:title" content="A Jornada da Comunhão · 150 dias nos Salmos">
-<meta property="og:description" content="Uma página por dia, do Salmo 1 ao 150. Devocional em PDF do canal Palavra Ensinada, com acesso imediato.">
+<meta property="og:title" content="Palavra Ensinada · Entenda a Bíblia e viva a Palavra">
+<meta property="og:description" content="Devocional, apostilas e estudos bíblicos em PDF do canal Palavra Ensinada. Veja páginas por dentro e receba na hora no seu e-mail.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://palavra-ensinada.vercel.app/">
 <meta property="og:image" content="https://palavra-ensinada.vercel.app/capas/og.jpg">
@@ -84,7 +84,7 @@ nav a:hover{color:var(--ink);background:var(--band)}
 .stage{position:relative;aspect-ratio:1/1.02;border-radius:32px;background:radial-gradient(120% 90% at 50% 100%,#2c3548 0,#1c2230 62%);overflow:hidden;box-shadow:0 40px 80px -40px rgba(28,34,48,.7);display:grid;place-items:center}
 .stage .rays{position:absolute;inset:0;width:100%;height:100%}
 .stage img{position:relative;width:min(54%,300px);height:auto;border-radius:3px 9px 9px 3px;transform:perspective(1000px) rotateY(-12deg);box-shadow:22px 30px 40px -16px rgba(0,0,0,.75)}
-.hero h1 small{display:block;font:700 15px/1.3 "Source Sans 3",sans-serif;color:var(--gold);margin-bottom:12px}
+.hgrid h1 small,.hgrid h2 small{display:block;font:700 15px/1.3 "Source Sans 3",sans-serif;color:var(--gold);margin-bottom:12px}
 .offer{display:flex;align-items:center;gap:14px 22px;flex-wrap:wrap;margin:26px 0 8px}
 .price{line-height:1.1;white-space:nowrap}
 .price b{font-size:40px;font-weight:700;letter-spacing:-.01em}
@@ -97,6 +97,32 @@ nav a:hover{color:var(--ink);background:var(--band)}
 .sub{font-size:19px;color:var(--soft);max-width:54ch}
 .sub b{color:var(--ink)}
 @media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr)}.stage{order:-1;max-width:440px;width:100%;margin:0 auto;aspect-ratio:1/.72}.stage img{width:40%;transform:perspective(1000px) rotateY(-10deg)}.offer .btn{width:100%}}
+.big2{font-size:clamp(30px,4.6vw,48px)}
+.hero h1{font-size:clamp(34px,5.4vw,58px)}
+.deal{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:22px 0 4px;padding:12px 18px;border-radius:18px;background:var(--paper);border:1.5px solid var(--gold2);box-shadow:var(--sh)}
+.deal .dt{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.deal .dp{white-space:nowrap}.deal .dp s{color:var(--soft);margin-right:6px}.deal .dp b{font-size:28px}.deal .dp i{font-style:normal;color:var(--soft);margin-left:6px}
+.deal .cdtxt{font-weight:700;font-size:14px;color:#9a3b2a;background:color-mix(in srgb,#e2c272 22%,transparent);border-radius:99px;padding:3px 12px;white-space:nowrap}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.fan{position:relative;width:100%;height:100%}
+.fan img{position:absolute;top:50%;width:31%;height:auto;border-radius:3px 8px 8px 3px;box-shadow:16px 24px 34px -14px rgba(0,0,0,.8);transform:translate(-50%,-50%) rotate(var(--r))}
+.trust{list-style:none;margin:clamp(30px,4vw,48px) auto 0;padding:18px;max-width:1180px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh)}
+.trust li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:center}
+.trust .ib{width:40px;height:40px;margin:0;color:var(--gold)}.trust .ib svg{width:22px;height:22px}
+.trust b{display:block;font-size:15.5px;line-height:1.25}.trust span{display:block;color:var(--soft);font-size:13.5px;line-height:1.35}
+@media(max-width:900px){.trust{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.hero .stage{order:0}.ctas .btn{flex:1 1 220px}}
+.picker{margin:26px 0 0}.picker p{font-weight:700;margin:0 0 10px}
+.picks{display:flex;flex-wrap:wrap;gap:10px}
+.pick{border:1px solid var(--line);background:var(--paper);color:var(--ink);font:600 15px "Source Sans 3",sans-serif;padding:10px 16px;border-radius:99px;cursor:pointer;min-height:44px;text-align:left}
+.pick:hover{border-color:var(--gold2)}.pick b{color:var(--gold)}
+.card.flash{animation:flash 1.6s ease}
+@keyframes flash{0%,60%{box-shadow:0 0 0 4px var(--gold2),var(--sh)}100%{box-shadow:var(--sh)}}
+.off{position:absolute;top:14px;right:14px;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#e2c272,#c79a3c);color:#1c2230;font:700 16px/1 "Source Sans 3",sans-serif;box-shadow:0 8px 18px -8px rgba(0,0,0,.5);transform:rotate(8deg)}
+.card .price s{display:block;font-size:14.5px;color:var(--soft);margin:0 0 2px}
+.micro{display:flex;align-items:center;justify-content:center;gap:6px;font-size:13px;color:var(--soft);text-align:center}
+.micro svg{width:15px;height:15px;color:var(--ok);flex:none}
+.bar .bt{line-height:1.2}.bar .bt b{display:block;font-size:15px}.bar .bt span{font-size:13px;color:var(--soft)}
 @media(prefers-reduced-motion:no-preference){.rays{animation:glow 5s ease-in-out infinite alternate}@keyframes glow{from{opacity:.55}to{opacity:1}}}
 
 /* calendário */
@@ -272,23 +298,60 @@ dialog::backdrop{background:rgba(17,20,27,.6);backdrop-filter:blur(4px)}
   <div class="top">
     <a class="brand" href="#inicio" aria-label="Palavra Ensinada, início"><span class="lg"><svg><use href="#logo"/></svg></span><b>Palavra Ensinada</b></a>
     <nav aria-label="Seções">
-      <a href="#materiais">Materiais</a><a href="#por-dentro">Por dentro</a><a href="#como-comprar">Como comprar</a><a href="#garantia">Garantia</a><a href="#duvidas">Dúvidas</a>
-      <a class="btn sm buylink" href="#comprar">Quero o meu</a>
+      <a href="#materiais">Materiais</a><a href="#destaque">Devocional</a><a href="#como-comprar">Como comprar</a><a href="#garantia">Garantia</a><a href="#duvidas">Dúvidas</a>
+      <a class="btn sm" href="#materiais">Ver materiais</a>
     </nav>
   </div>
 </header>
 <a class="promo" id="promo" href="#materiais"><b></b><span></span><span class="cd" id="cd"></span></a>
 
 <main id="inicio">
-  <section class="band hero" id="comprar">
+  <section class="band hero" id="topo">
     <div class="wrap hgrid">
       <div>
-        <span class="pill"><i><svg><use href="#logo"/></svg></i>Devocional do canal Palavra Ensinada</span>
-        <h1><small>A Jornada da Comunhão</small>150 dias nos Salmos. Uma página por dia.</h1>
+        <span class="pill"><i><svg><use href="#logo"/></svg></i>Loja oficial do canal Palavra Ensinada</span>
+        <h1>Entenda a Bíblia e viva a Palavra todos os dias</h1>
+        <p class="sub">Devocional, apostilas e estudos bíblicos em PDF. Veja páginas de verdade antes de comprar e receba <b>na hora, no seu e-mail</b>.</p>
+        <div class="deal" id="deal"></div>
+        <div class="ctas">
+          <a class="btn big gold" id="hero-cta" href="#materiais"><svg><use href="#i-book"/></svg>Ver os materiais</a>
+          <a class="btn big ghost" href="#destaque">Conhecer o devocional</a>
+        </div>
+      </div>
+      <div class="stage">
+        <svg class="rays" viewBox="0 0 520 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <circle cx="260" cy="270" r="250" fill="url(#halo)"/>
+          <g fill="url(#ray)"><path d="M250 270 225 0h70l-25 270z"/><path d="M244 274 90 40l46-24 120 252z" opacity=".7"/><path d="M276 274 430 40l-46-24-120 252z" opacity=".7"/><path d="M238 282 0 170l16-40 228 140z" opacity=".45"/><path d="M282 282 520 170l-16-40-228 140z" opacity=".45"/></g>
+        </svg>
+        <div class="fan" id="fan"></div>
+      </div>
+    </div>
+    <ul class="trust">
+      <li><span class="ib"><svg><use href="#i-lock"/></svg></span><div><b>Compra segura</b><span>Pagamento pela Cakto, com Pix ou cartão</span></div></li>
+      <li><span class="ib"><svg><use href="#i-bolt"/></svg></span><div><b>Acesso imediato</b><span>O material chega no seu e-mail na hora</span></div></li>
+      <li><span class="ib"><svg><use href="#i-shield"/></svg></span><div><b>Garantia de 7 dias</b><span>Não gostou, devolvemos o valor</span></div></li>
+      <li><span class="ib"><svg><use href="#i-chat"/></svg></span><div><b>Atendimento de verdade</b><span>Fale com a gente pelo WhatsApp</span></div></li>
+    </ul>
+  </section>
+
+  <section class="band alt" id="materiais">
+    <div class="wrap">
+      <h2>Escolha o seu material</h2>
+      <p class="lead" id="mat-lead">Toque em um material para ver as páginas por dentro antes de comprar.</p>
+      <div class="picker"><p>Não sabe por onde começar?</p><div class="picks" id="picks"></div></div>
+      <div class="grid" id="produtos"></div>
+    </div>
+  </section>
+
+  <section class="band" id="destaque">
+    <div class="wrap hgrid">
+      <div>
+        <span class="pill"><i><svg><use href="#logo"/></svg></i>Destaque do mês · Devocional</span>
+        <h2 class="big2"><small>A Jornada da Comunhão</small>150 dias nos Salmos. Uma página por dia.</h2>
         <p class="sub">Comece 2027 lendo um salmo por dia, do 1 ao 150. Cada página traz o versículo-chave, o contexto, uma reflexão para a vida real, <b>Cristo em cada salmo</b> e uma pergunta para você levar para o dia.</p>
         <div class="offer">
           <div class="price" id="hero-price"></div>
-          <a class="btn big gold buylink" id="hero-buy" href="#" target="_blank" rel="noopener"><svg><use href="#i-cart"/></svg>Quero começar a jornada</a>
+          <a class="btn big gold buylink" id="dest-buy" href="#" target="_blank" rel="noopener"><svg><use href="#i-cart"/></svg>Quero começar a jornada</a>
         </div>
         <span class="perday" id="perday"></span>
         <ul class="chips">
@@ -297,7 +360,6 @@ dialog::backdrop{background:rgba(17,20,27,.6);backdrop-filter:blur(4px)}
           <li><svg><use href="#i-shield"/></svg>Garantia de 7 dias</li>
           <li><svg><use href="#i-book"/></svg>PDF · 169 páginas</li>
         </ul>
-        <a class="alsolink" href="#materiais" id="alsolink">Veja também os outros materiais do canal ↓</a>
       </div>
       <div class="stage">
         <svg class="rays" viewBox="0 0 520 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -388,15 +450,7 @@ dialog::backdrop{background:rgba(17,20,27,.6);backdrop-filter:blur(4px)}
     </div>
   </section>
 
-  <section class="band" id="materiais">
-    <div class="wrap">
-      <h2>Todos os materiais do canal</h2>
-      <p class="lead" id="mat-lead">Toque em um material para ver as páginas por dentro antes de comprar.</p>
-      <div class="grid" id="produtos"></div>
-    </div>
-  </section>
-
-  <section class="band alt" id="como-comprar">
+  <section class="band" id="como-comprar">
     <div class="wrap">
       <h2>Como comprar, passo a passo</h2>
       <p class="lead">Leva poucos minutos. Você não precisa instalar nada.</p>
@@ -410,7 +464,7 @@ dialog::backdrop{background:rgba(17,20,27,.6);backdrop-filter:blur(4px)}
     </div>
   </section>
 
-  <section class="band" id="garantia">
+  <section class="band alt" id="garantia">
     <div class="wrap safe">
       <div>
         <h2>Sua compra protegida</h2>
@@ -431,7 +485,7 @@ dialog::backdrop{background:rgba(17,20,27,.6);backdrop-filter:blur(4px)}
     </div>
   </section>
 
-  <section class="band alt" id="duvidas">
+  <section class="band" id="duvidas">
     <div class="wrap">
       <h2 class="center">Dúvidas frequentes</h2>
       <div class="faq" id="faq"></div>
@@ -441,11 +495,12 @@ dialog::backdrop{background:rgba(17,20,27,.6);backdrop-filter:blur(4px)}
   <section class="band" style="padding-top:0">
     <div class="final">
       <svg style="width:64px;height:64px;color:#d9b45f"><use href="#logo"/></svg>
-      <h2 style="color:#f0d79a">Sua jornada pelos Salmos começa com uma página</h2>
-      <p class="lead">Do Salmo 1 ao 150, um dia de cada vez, na presença de Deus.</p>
+      <h2 style="color:#f0d79a">Comece hoje a estudar a Palavra com profundidade</h2>
+      <p class="lead" id="final-lead">Escolha o seu material. O acesso chega no seu e-mail assim que o pagamento é confirmado.</p>
       <div class="stack">
-        <div class="price" id="final-price"></div>
-        <a class="btn big gold buylink" href="#" target="_blank" rel="noopener"><svg><use href="#i-cart"/></svg>Quero começar a jornada</a>
+        <span class="cdtxt" style="color:#f0d79a;font-weight:700"></span>
+        <a class="btn big gold" href="#materiais"><svg><use href="#i-book"/></svg>Ver os materiais</a>
+        <span style="color:#c9c3b5;font-size:14.5px">Pix ou cartão · acesso imediato · garantia de 7 dias</span>
       </div>
     </div>
   </section>
@@ -458,7 +513,7 @@ dialog::backdrop{background:rgba(17,20,27,.6);backdrop-filter:blur(4px)}
   </div>
 </footer>
 
-<div class="bar" id="bar" aria-hidden="true"><div class="price" id="bar-price"></div><a class="btn gold buylink" href="#" target="_blank" rel="noopener" tabindex="-1">Quero o meu</a></div>
+<div class="bar" id="bar" aria-hidden="true"><div class="bt"><b id="bar-t">Materiais do canal</b><span class="cdtxt" id="bar-cd">Pix ou cartão · acesso imediato</span></div><a class="btn gold" href="#materiais" tabindex="-1">Ver materiais</a></div>
 <a class="wa" href="https://wa.me/5521988315509" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg><use href="#i-chat"/></svg><span>Dúvidas? Fale no WhatsApp</span></a>
 
 <dialog id="prev" aria-labelledby="pv-t">
@@ -484,7 +539,7 @@ const CONTATO = { email:"palavraensinada01@gmail.com", whatsapp:"5521988315509",
 const PRODUTOS = [
   { tipo:"Devocional", titulo:"A Jornada da Comunhão", paginas:"169 páginas", dias:150,
     preco:"19,99", lancamento:"9,99", link:"https://pay.cakto.com.br/h9m7jcq_1400642",
-    capa:"capas/a-jornada-da-comunhao.jpg", fotos:[["capas/dia-1.jpg","Dia 1 · Salmo 1"]], rotuloFotos:"Dia 1", acao:"Quero começar a jornada",
+    capa:"capas/a-jornada-da-comunhao.jpg", pick:"Criar o hábito de ler a Bíblia todo dia", fotos:[["capas/dia-1.jpg","Dia 1 · Salmo 1"]], rotuloFotos:"Dia 1", acao:"Quero começar a jornada",
     card:"150 dias nos Salmos, uma página por dia: versículo-chave, contexto, reflexão, Cristo no salmo e uma pergunta para o dia.",
     resumo:"150 Salmos, 150 dias de reflexão na presença de Deus. Uma página por dia, com reflexão profunda, aplicação para a vida real e o salmo sempre apontando para Cristo.",
     itens:["Todos os 150 salmos, um por dia, do 1 ao 150","Versículo-chave, contexto, reflexão e Cristo nos Salmos","Pergunta para refletir e oração a cada 10 dias"],
@@ -499,7 +554,7 @@ const PRODUTOS = [
       ["Fim da jornada","Uma palavra final para continuar em comunhão","169"]] },
   { tipo:"Combo · 2 apostilas", titulo:"A Bíblia Explicada · Volumes 1 e 2", paginas:"148 páginas", destaque:"Melhor valor",
     preco:"34,99", lancamento:"14,99", link:"https://pay.cakto.com.br/sqm3tiv_1406119",
-    capas:["capas/biblia-explicada-vol1.jpg","capas/biblia-explicada-vol2.jpg"],
+    capas:["capas/biblia-explicada-vol1.jpg","capas/biblia-explicada-vol2.jpg"], pick:"Entender a Bíblia livro por livro",
     card:"Os 66 livros da Bíblia explicados, de Gênesis a Apocalipse: o Antigo e o Novo Testamento juntos, pelo menor preço.",
     resumo:"Os dois volumes da apostila: os 66 livros da Bíblia explicados, de Gênesis a Apocalipse. Cada livro tem duas páginas: uma ficha com autor, data, destinatários, período, versículo-chave e fatos em destaque, e um resumo detalhado com contexto histórico e cultural, propósito e esboço.",
     itens:["Volume 1 · Antigo Testamento: 39 livros, 87 páginas","Volume 2 · Novo Testamento: 27 livros, 61 páginas","Ficha e resumo de cada livro, com contexto e esboço","Linhas do tempo, mapas e páginas de introdução"],
@@ -531,7 +586,7 @@ const PRODUTOS = [
     fotos:[["capas/biblia-nt-mateus.jpg","Mateus · a ficha do livro"],["capas/biblia-nt-mateus-2.jpg","Mateus · entendendo o livro"],["capas/biblia-nt-mapa.jpg","As viagens de Paulo"]] },
   { tipo:"Estudo", titulo:"Enxergando Jesus em todos os livros", paginas:"137 páginas",
     preco:"19,99", lancamento:"9,99", link:"https://pay.cakto.com.br/3d7kzj6_1406383",
-    capa:"capas/enxergando-jesus.jpg",
+    capa:"capas/enxergando-jesus.jpg", pick:"Ver Jesus do Gênesis ao Apocalipse",
     card:"Como Cristo é revelado em cada um dos 66 livros da Bíblia, de Gênesis a Apocalipse.",
     resumo:"Jesus nunca foi o plano B de Deus: Ele sempre foi o plano central. A revelação de Cristo nos 66 livros da Bíblia, de Gênesis a Apocalipse, com profecias, figuras e o cumprimento no Novo Testamento.",
     itens:["Os 66 livros, com 2 páginas cada","Como Cristo é revelado, o versículo-chave e onde ele se cumpre no Novo Testamento","Profecias, figuras e o quadro Da promessa ao cumprimento","Frase de impacto, pergunta para reflexão e oração em cada livro","Sumário com links para ir direto a qualquer livro"],
@@ -543,7 +598,7 @@ const PRODUTOS = [
     fotos:[["capas/jesus-genesis.jpg","Gênesis · Jesus, a Semente prometida"],["capas/jesus-genesis-2.jpg","Gênesis · o fio do plano"],["capas/jesus-exodo.jpg","Êxodo · Jesus, o Cordeiro pascal"]] },
   { tipo:"Apostila", titulo:"Quando o Céu Desce: a atuação do Espírito na História", paginas:"48 páginas",
     preco:"14,99", lancamento:"9,99", link:"https://pay.cakto.com.br/35pj2vc_1406546",
-    capa:"capas/quando-o-ceu-desce.jpg",
+    capa:"capas/quando-o-ceu-desce.jpg", pick:"Estudar os grandes avivamentos",
     card:"Dez avivamentos, de Samuel a Pyongyang: cinco nas Escrituras e cinco na história da Igreja.",
     resumo:"Dez avivamentos, de Samuel a Pyongyang: cinco nas Escrituras e cinco na história da Igreja. Cada capítulo mostra o que Deus fez quando o Seu povo voltou para Ele e desperta em você a fome de buscar o mesmo.",
     itens:["10 avivamentos: 3 no Antigo Testamento, 2 no Novo e 5 na história","Ficha ilustrada de cada avivamento: quando, onde, quem e versículo-chave","Frases de impacto, lição para hoje e perguntas para refletir","Espaço para anotações em cada capítulo"],
@@ -584,35 +639,52 @@ const priceHtml=p=>emLanc(p)
   ?`<b>R$ ${esc(p.lancamento)}</b><em>lançamento até ${fimLanc} · depois R$ ${esc(p.preco)}</em>`
   :`<b>R$ ${esc(p.preco)}</b><em>${esc(p.nota||"pagamento único · acesso imediato")}</em>`;
 const P=PRODUTOS[0];
+const cardPrice=p=>emLanc(p)?`<s>de R$ ${esc(p.preco)}</s><b>R$ ${esc(p.lancamento)}</b><em>preço de dezembro, até ${fimLanc}</em>`:priceHtml(p);
 
 /* preço e links do destaque */
-for(const id of ["hero-price","final-price","bar-price"]) $(id).innerHTML=priceHtml(P);
+$("hero-price").innerHTML=priceHtml(P);
 for(const a of document.querySelectorAll(".buylink")){ if(P.link){a.href=P.link;a.target="_blank";a.rel="noopener";} }
 const centavos=Math.ceil(num(valor(P))/P.dias*100);
 $("perday").textContent=`Menos de ${centavos} centavos por dia de devocional`;
 $("anchor-n").textContent=`Menos de ${centavos} centavos por dia`;
 $("anchor-p").innerHTML=(emLanc(P)?`<s>de R$ ${esc(P.preco)}</s>`:"")+`<b>R$ ${esc(valor(P))}</b>`;
 
-/* faixa do lançamento com contagem */
+/* oferta, faixa do lançamento e contagem */
 const promo=$("promo");
-if(emLanc(P)){
+const lanc=PRODUTOS.filter(emLanc);
+const minimo=PRODUTOS.map(valor).sort((a,b)=>num(a)-num(b))[0];
+if(lanc.length){
   promo.querySelector("b").textContent=`${LANCAMENTO.rotulo}: cada material por R$ ${P.lancamento}`;
   promo.querySelector("span").textContent=`Depois de ${fimLanc}, o preço sobe.`;
+  $("deal").innerHTML=`<span class="dt">Oferta de dezembro</span><span class="dp"><s>R$ ${esc(P.preco)}</s><b>R$ ${esc(P.lancamento)}</b><i>cada material</i></span><span class="cdtxt"></span>`;
   $("mat-lead").textContent=`Até ${fimLanc}, cada material sai por R$ ${P.lancamento}, e os dois volumes de A Bíblia Explicada juntos por menos. Toque em um material para ver as páginas por dentro.`;
+  $("bar-t").textContent=`Oferta de dezembro: R$ ${P.lancamento}`;
   const fim=new Date(LANCAMENTO.ate+"T23:59:59-03:00").getTime();
   const tick=()=>{const s=Math.max(0,Math.floor((fim-Date.now())/1000));const d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);
-    $("cd").textContent=s?`Termina em ${d?d+"d ":""}${h}h ${String(m).padStart(2,"0")}min`:"Último dia";};
+    const t=s?`Termina em ${d?d+"d ":""}${h}h ${String(m).padStart(2,"0")}min`:"Último dia";
+    $("cd").textContent=t;document.querySelectorAll(".cdtxt").forEach(e=>e.textContent=t);};
   tick();setInterval(tick,30000);
-}else promo.remove();
+}else{
+  promo.remove();
+  $("deal").innerHTML=`<span class="dt">Materiais em PDF</span><span class="dp"><i>a partir de</i> <b>R$ ${esc(minimo)}</b></span>`;
+  document.querySelectorAll(".cdtxt").forEach(e=>e.textContent="Pix ou cartão · acesso imediato");
+}
+
+/* capas em leque na abertura */
+const leque=[2,4,0,5,3].map(i=>PRODUTOS[i]).filter(Boolean);
+const pos=[[-31,-12,3],[-16,-6,4],[0,0,6],[16,6,4],[31,12,3]];
+$("fan").innerHTML=leque.map((p,k)=>{const [x,r,z]=pos[k];return `<img src="${esc(p.capa||p.capas[0])}" alt="${esc(p.titulo)}" style="left:calc(50% + ${x}%);--r:${r}deg;z-index:${z};${k===2?"width:36%;":""}margin-top:${Math.abs(x)/3}%">`}).join("");
 
 /* todos os materiais */
 const capaHtml=p=>p.capas?`<span class="duo">${p.capas.map(c=>`<img src="${esc(c)}" alt="" loading="lazy">`).join("")}</span>`:(p.capa?`<img src="${esc(p.capa)}" alt="" loading="lazy">`:"");
 $("produtos").innerHTML=PRODUTOS.map((p,i)=>`<article class="card">
-  <button class="show" data-open="${i}" aria-label="Ver por dentro: ${esc(p.titulo)}">${capaHtml(p)}${p.destaque?`<span class="badge">${esc(p.destaque)}</span>`:""}</button>
+  <button class="show" data-open="${i}" aria-label="Ver por dentro: ${esc(p.titulo)}">${capaHtml(p)}${p.destaque?`<span class="badge">${esc(p.destaque)}</span>`:""}${emLanc(p)?`<span class="off">-${Math.round((1-num(p.lancamento)/num(p.preco))*100)}%</span>`:""}</button>
   <div class="body"><span class="tag">${esc(p.tipo)} · ${esc(p.paginas)}</span><h3>${esc(p.titulo)}</h3><p>${esc(p.card||p.resumo||"")}</p>
   <button class="peek" data-open="${i}" data-tab="2"><svg><use href="#i-eye"/></svg>Ver páginas por dentro</button>
-  <div class="buy"><div class="price">${priceHtml(p)}</div>${p.link?`<a class="btn gold" href="${esc(p.link)}" target="_blank" rel="noopener">Comprar</a>`:`<span class="btn" aria-disabled="true">Em breve</span>`}</div></div></article>`).join("");
-if(PRODUTOS.length<2) $("alsolink").remove();
+  <div class="buy"><div class="price">${cardPrice(p)}</div>${p.link?`<a class="btn gold" href="${esc(p.link)}" target="_blank" rel="noopener"><svg><use href="#i-cart"/></svg>Comprar agora</a><span class="micro"><svg><use href="#i-lock"/></svg>Pix ou cartão · acesso imediato · garantia de 7 dias</span>`:`<span class="btn" aria-disabled="true">Em breve</span>`}</div></div></article>`).join("");
+$("picks").innerHTML=PRODUTOS.map((p,i)=>p.pick?`<button class="pick" data-go="${i}">${esc(p.pick)} <b>→</b></button>`:"").join("");
+document.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(!b)return;const card=$("produtos").children[+b.dataset.go];
+  card.scrollIntoView({behavior:"smooth",block:"center"});card.classList.remove("flash");void card.offsetWidth;card.classList.add("flash");});
 
 /* dúvidas */
 $("faq").innerHTML=FAQ.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("");
@@ -627,7 +699,7 @@ $("contato").innerHTML=c.join(" · ");
 /* barra fixa: aparece depois que o botão da capa sai da tela */
 const bar=$("bar");
 const io=new IntersectionObserver(([e])=>{const on=!e.isIntersecting&&e.boundingClientRect.top<0;bar.classList.toggle("on",on);document.body.classList.toggle("baron",on);bar.setAttribute("aria-hidden",!on);});
-io.observe($("hero-buy"));
+io.observe($("hero-cta"));
 
 /* prévia: resumo, sumário e Dia 1 */
 const dlg=$("prev"),body=$("pv-body"),tabs=[...dlg.querySelectorAll("[role=tab]")];
